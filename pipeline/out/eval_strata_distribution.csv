@@ -1,0 +1,6 @@
+﻿blocker,candidate_pairs,annotated_units
+B1_seed_anchor,10,10
+B2_geo_token,120,114
+B3_one_factory_many_names,31,29
+B4_cross_list_near_duplicate,180,155
+B5_random_cross,159,137

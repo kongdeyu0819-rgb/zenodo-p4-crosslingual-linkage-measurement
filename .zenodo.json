@@ -1,0 +1,27 @@
+{
+  "title": "Reproducibility package for: AI-Augmented Measurement from Heterogeneous Global Health Administrative Data: A Unified Framework for Cross-Lingual Entity Linkage, Text-Derived Variables, and Error Propagation into Causal Estimates",
+  "creators": [
+    {
+      "name": "Kong, Deyu",
+      "orcid": "0009-0002-3621-5719",
+      "affiliation": "aSSIST University, Seoul, Republic of Korea"
+    },
+    {
+      "name": "Huang, Minghao",
+      "orcid": "0000-0001-9129-1744",
+      "affiliation": "aSSIST University, Seoul, Republic of Korea"
+    }
+  ],
+  "description": "De-identified gold-standard annotation tables (entity linkage, implementation start-point extraction, HS-code use extraction), a fixed-configuration analysis pipeline with its derived result tables, bootstrap confidence-interval script and SHA-256 manifest. Source regulator lists (WHO prequalification and Chinese NMPA registration annex) are not redistributed. Annotator identities are replaced by annotator A/B.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "dataset",
+  "keywords": [
+    "record linkage",
+    "natural language processing",
+    "global health",
+    "error propagation",
+    "causal inference",
+    "regulatory science"
+  ]
+}

@@ -1,0 +1,259 @@
+unit_id,code,code_level,source_column_hint,candidate_product_text,therapeutic_area,stratum,label_A,evidence_span_A,confidence_A,annotator_A
+G3-0001,3002,HS4,变量命名提示：血制品/疫苗类,"Artesunate/Pyronaridine (phosphate) Tablet, Film-coated 60mg/180mg",Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0002,3002,HS4,变量命名提示：血制品/疫苗类,"Miltefosine Capsules, hard 50 mg",Neglected tropical diseases,PHARMA_HS2_HS4,other_medicine,"Miltefosine Capsules, hard 50 mg",,annotator A
+G3-0003,2939,HS4,变量命名提示：青蒿素类 API 出口,"Pyrimethamine/Sulfadoxine Tablet, Dispersible+Amodiaquine (hydrochloride) Tablet, Dispersible   12.5mg/250mg+76.5mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0004,29,HS2,第29章 有机化学品（合计）,Oxytocin Solution for injection 10 IU/ml,Reproductive health,PHARMA_HS2_HS4,other_medicine,Oxytocin Solution for injection 10 IU/ml,,annotator A
+G3-0005,2941,HS4,变量命名提示：抗生素类,"Pyrimethamine/Sulfadoxine Tablet, Dispersible + Amodiaquine (hydrochloride) Tablet, Dispersible 25mg/500mg + 150mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0006,30,HS2,第30章 药品（合计）,"Zidovudine Solution, Oral 10mg/ml",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Zidovudine Solution, Oral 10mg/ml",,annotator A
+G3-0007,29,HS2,第29章 有机化学品（合计）,Artesunate Powder for solution for injection 120 mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0008,3003,HS4,变量命名提示：未配定剂量药品,"Clofazimine Tablet, Film-coated 100mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Clofazimine Tablet, Film-coated 100mg",,annotator A
+G3-0009,3004,HS4,变量命名提示：已配定剂量成药,"Pyrimethamine/Sulfadoxine Tablet, Dispersible+Amodiaquine (hydrochloride) Tablet, Dispersible   12.50mg/250mg+76.5mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0010,3004,HS4,变量命名提示：已配定剂量成药,"Linezolid Tablet, Dispersible 150mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Linezolid Tablet, Dispersible 150mg",,annotator A
+G3-0011,3002,HS4,变量命名提示：血制品/疫苗类,Amodiaquine (hydrochloride)/Artesunate Tablet 67.5mg/25mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0012,29,HS2,第29章 有机化学品（合计）,"Albendazole Tablets, Chewable 400mg",Neglected tropical diseases,PHARMA_HS2_HS4,other_medicine,"Albendazole Tablets, Chewable 400mg",,annotator A
+G3-0013,30,HS2,第30章 药品（合计）,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0014,3002,HS4,变量命名提示：血制品/疫苗类,"Lamivudine/Tenofovir disoproxil fumarate Tablet, Film-coated 300mg/300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Lamivudine/Tenofovir disoproxil fumarate Tablet, Film-coated 300mg/300mg",,annotator A
+G3-0015,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,"普通医用口罩,帽子",医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,"普通医用口罩,帽子",,annotator A
+G3-0016,3002,HS4,变量命名提示：血制品/疫苗类,"Levofloxacin Tablet, Dispersible 100mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Levofloxacin Tablet, Dispersible 100mg",,annotator A
+G3-0017,630790,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,急救和转运用呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,急救和转运用呼吸机,,annotator A
+G3-0018,2939,HS4,变量命名提示：青蒿素类 API 出口,"Ethinylestradiol/Levonorgestrel Tablet, Film-coated 30mcg/150mcg",Reproductive health,PHARMA_HS2_HS4,other_medicine,"Ethinylestradiol/Levonorgestrel Tablet, Film-coated 30mcg/150mcg",,annotator A
+G3-0019,29,HS2,第29章 有机化学品（合计）,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 25mg/500mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0020,29,HS2,第29章 有机化学品（合计）,"Moxifloxacin (hydrochloride) Tablet, Film-coated 400mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Moxifloxacin (hydrochloride) Tablet, Film-coated 400mg",,annotator A
+G3-0021,380894,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,新型冠状病毒2019-nCoV核酸检测试剂盒（恒温扩增-实时荧光法）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,新型冠状病毒2019-nCoV核酸检测试剂盒（恒温扩增-实时荧光法）,,annotator A
+G3-0022,3002,HS4,变量命名提示：血制品/疫苗类,"Desogestrel/Ethinylestradiol Tablet, Film-coated+Placebo Tablet, Film-coated   150mcg/30mcg+0mg",Reproductive health,PHARMA_HS2_HS4,other_medicine,"Desogestrel/Ethinylestradiol Tablet, Film-coated+Placebo Tablet, Film-coated  ",,annotator A
+G3-0023,621010,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用防护服,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用防护服,,annotator A
+G3-0024,2941,HS4,变量命名提示：抗生素类,"Dolutegravir (sodium) Tablet, Film-coated 50mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Dolutegravir (sodium) Tablet, Film-coated 50mg",,annotator A
+G3-0025,2941,HS4,变量命名提示：抗生素类,Artemether/Lumefantrine Tablet 80mg/480mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0026,630790,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用口罩,,annotator A
+G3-0027,2941,HS4,变量命名提示：抗生素类,"Pyrimethamine/Sulfadoxine Tablet, Dispersible + Amodiaquine (hydrochloride) Tablet, Dispersible 12.5mg/250mg + 76.5mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0028,3004,HS4,变量命名提示：已配定剂量成药,"Darunavir (ethanolate)/Ritonavir Tablet, Film-coated 400mg/50mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Darunavir (ethanolate)/Ritonavir Tablet, Film-coated 400mg/50mg",,annotator A
+G3-0029,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,单水平持续正压呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,单水平持续正压呼吸机,,annotator A
+G3-0030,621010,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,小儿呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,小儿呼吸机,,annotator A
+G3-0031,3002,HS4,变量命名提示：血制品/疫苗类,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 25mg/500mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0032,3003,HS4,变量命名提示：未配定剂量药品,Norethisterone enantate Solution for injection 200mg/ml,Reproductive health,PHARMA_HS2_HS4,other_medicine,Norethisterone enantate Solution for injection 200mg/ml,,annotator A
+G3-0033,902519,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,红外耳温计,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,红外耳温计,,annotator A
+G3-0034,902580,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,红外额式体温计,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,红外额式体温计,,annotator A
+G3-0035,30,HS2,第30章 药品（合计）,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 12.50mg/250mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0036,380894,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,非接触红外额温计,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,非接触红外额温计,,annotator A
+G3-0037,300590,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性手术口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性手术口罩,,annotator A
+G3-0038,3002,HS4,变量命名提示：血制品/疫苗类,"Rifapentine Tablet, Film-coated 300mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Rifapentine Tablet, Film-coated 300mg",,annotator A
+G3-0039,3002,HS4,变量命名提示：血制品/疫苗类,Artesunate Powder for solution for injection 60mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0040,3004,HS4,变量命名提示：已配定剂量成药,"Ritonavir Tablet, Film-coated 100mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Ritonavir Tablet, Film-coated 100mg",,annotator A
+G3-0042,3004,HS4,变量命名提示：已配定剂量成药,Sulfamethoxazole/Trimethoprim Tablet 400mg/80mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Sulfamethoxazole/Trimethoprim Tablet 400mg/80mg,,annotator A
+G3-0043,3003,HS4,变量命名提示：未配定剂量药品,Amodiaquine (hydrochloride)/Artesunate Tablet 270mg/100mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0044,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,小儿呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,小儿呼吸机,,annotator A
+G3-0045,3003,HS4,变量命名提示：未配定剂量药品,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0046,3003,HS4,变量命名提示：未配定剂量药品,Nicotine resinate (polacrilex) 20% Medicated chewing gum 2mg,Disorders caused by tobacco use,PHARMA_HS2_HS4,other_medicine,Nicotine resinate (polacrilex) 20% Medicated chewing gum 2mg,,annotator A
+G3-0047,3003,HS4,变量命名提示：未配定剂量药品,Amodiaquine (hydrochloride)/Artesunate Tablet 67.5mg/25mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0048,2941,HS4,变量命名提示：抗生素类,Lopinavir/Ritonavir Tablet 100mg/25mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Lopinavir/Ritonavir Tablet 100mg/25mg,,annotator A
+G3-0049,2939,HS4,变量命名提示：青蒿素类 API 出口,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0050,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性无菌口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性无菌口罩,,annotator A
+G3-0051,2941,HS4,变量命名提示：抗生素类,Artemether/Lumefantrine Tablet 80mg/480mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0052,30,HS2,第30章 药品（合计）,Sulfamethoxazole/Trimethoprim Tablet 400 mg/80 mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Sulfamethoxazole/Trimethoprim Tablet 400 mg/80 mg,,annotator A
+G3-0054,621010,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用医用普通口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用医用普通口罩,,annotator A
+G3-0055,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用防护口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用防护口罩,,annotator A
+G3-0056,3002,HS4,变量命名提示：血制品/疫苗类,"Dolutegravir (sodium) Tablet, Film-coated 50mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Dolutegravir (sodium) Tablet, Film-coated 50mg",,annotator A
+G3-0058,30,HS2,第30章 药品（合计）,"Linezolid Tablet, Film-coated 600mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Linezolid Tablet, Film-coated 600mg",,annotator A
+G3-0059,30,HS2,第30章 药品（合计）,Amodiaquine (hydrochloride)/Artesunate Tablet 67.5mg/25mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0060,300590,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用无菌口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用无菌口罩,,annotator A
+G3-0061,3003,HS4,变量命名提示：未配定剂量药品,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0062,2941,HS4,变量命名提示：抗生素类,"Dolutegravir (sodium)/Lamivudine/Tenofovir disoproxil fumarate Tablet, Film-coated 50mg/300mg/300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Dolutegravir (sodium)/Lamivudine/Tenofovir disoproxil fumarate Tablet,",,annotator A
+G3-0063,3004,HS4,变量命名提示：已配定剂量成药,"Pyrimethamine/Sulfadoxine Tablet, Dispersible + Amodiaquine (hydrochloride) Tablet, Dispersible 12.5mg/250mg + 75mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0064,29,HS2,第29章 有机化学品（合计）,Tenofovir disoproxil fumarate Tablet 300mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Tenofovir disoproxil fumarate Tablet 300mg,,annotator A
+G3-0065,2941,HS4,变量命名提示：抗生素类,Amodiaquine (hydrochloride)/Artesunate Tablet 135mg/50mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0066,3004,HS4,变量命名提示：已配定剂量成药,"Nirmatrelvir Tablet, Film-coated + Ritonavir Tablet, Film-coated 150mg + 100mg",Covid-19,PHARMA_HS2_HS4,other_medicine,"Nirmatrelvir Tablet, Film-coated + Ritonavir Tablet, Film-coated 150mg + 100mg",,annotator A
+G3-0067,300590,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用医用外科口罩(非无菌),医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用医用外科口罩(非无菌),,annotator A
+G3-0068,30,HS2,第30章 药品（合计）,"Levofloxacin Tablet, Film-coated 500mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Levofloxacin Tablet, Film-coated 500mg",,annotator A
+G3-0069,380894,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用外科口罩（非无菌）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用外科口罩（非无菌）,,annotator A
+G3-0070,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用外科口罩(无菌型）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用外科口罩(无菌型）,,annotator A
+G3-0071,29,HS2,第29章 有机化学品（合计）,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 12.50mg/250mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0072,3004,HS4,变量命名提示：已配定剂量成药,Sulfamethoxazole/Trimethoprim Tablet 800mg/160mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Sulfamethoxazole/Trimethoprim Tablet 800mg/160mg,,annotator A
+G3-0073,2941,HS4,变量命名提示：抗生素类,Amodiaquine (hydrochloride)/Artesunate Tablet 67.5mg/25mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0074,30,HS2,第30章 药品（合计）,"Efavirenz/Emtricitabine/Tenofovir disoproxil fumarate Tablet, Film-coated 600mg/200mg/300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Efavirenz/Emtricitabine/Tenofovir disoproxil fumarate Tablet, Film-coated",,annotator A
+G3-0075,30,HS2,第30章 药品（合计）,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0076,29,HS2,第29章 有机化学品（合计）,"Efavirenz Tablet, Film-coated 600mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Efavirenz Tablet, Film-coated 600mg",,annotator A
+G3-0077,30,HS2,第30章 药品（合计）,Artesunate Powder for solution for injection 180mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0079,630790,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,单水平持续正压呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,单水平持续正压呼吸机,,annotator A
+G3-0080,3004,HS4,变量命名提示：已配定剂量成药,Lamivudine Tablet 300mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Lamivudine Tablet 300mg,,annotator A
+G3-0081,29,HS2,第29章 有机化学品（合计）,"Pyrimethamine/Sulfadoxine Tablet, Dispersible+Amodiaquine (hydrochloride) Tablet, Dispersible   12.50mg/250mg+76.5mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0082,3002,HS4,变量命名提示：血制品/疫苗类,"Darunavir Tablet, Film-coated 600mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Darunavir Tablet, Film-coated 600mg",,annotator A
+G3-0083,3002,HS4,变量命名提示：血制品/疫苗类,Artemether/Lumefantrine Tablet 80mg/480mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0084,300590,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,转运呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,转运呼吸机,,annotator A
+G3-0085,3004,HS4,变量命名提示：已配定剂量成药,Amodiaquine (hydrochloride)/Artesunate Tablet 67.5mg/25mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0086,30,HS2,第30章 药品（合计）,"Oseltamivir (phosphate) Capsules, hard 45mg",Influenza,PHARMA_HS2_HS4,other_medicine,"Oseltamivir (phosphate) Capsules, hard 45mg",,annotator A
+G3-0087,29,HS2,第29章 有机化学品（合计）,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 12.50mg/250mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0088,2941,HS4,变量命名提示：抗生素类,"Lenacapavir Tablet, Film-coated 300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Lenacapavir Tablet, Film-coated 300mg",,annotator A
+G3-0089,3002,HS4,变量命名提示：血制品/疫苗类,Amodiaquine (hydrochloride)/Artesunate Tablet 67.5mg/25mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0090,2941,HS4,变量命名提示：抗生素类,Pretomanid Tablet 200mg,Tuberculosis,PHARMA_HS2_HS4,other_medicine,Pretomanid Tablet 200mg,,annotator A
+G3-0091,3002,HS4,变量命名提示：血制品/疫苗类,"Dihydroartemisinin/Piperaquine phosphate Tablet, Film-coated 60mg/480mg",Malaria,PHARMA_HS2_HS4,antimalarial,Dihydroartemisinin,,annotator A
+G3-0092,29,HS2,第29章 有机化学品（合计）,"Desogestrel/Ethinylestradiol Tablet + Placebo Tablet, coated 0.150mg/0.030mg + 0mg",Reproductive health,PHARMA_HS2_HS4,other_medicine,"Desogestrel/Ethinylestradiol Tablet + Placebo Tablet, coated 0.150mg/0.030mg +",,annotator A
+G3-0093,3002,HS4,变量命名提示：血制品/疫苗类,Artesunate Powder for solution for injection 60mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0094,380894,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用口罩、帽子组合包,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用口罩、帽子组合包,,annotator A
+G3-0095,380894,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,新型冠状病毒（2019-nCoV）抗体检测试剂盒（胶体金法）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,新型冠状病毒（2019-nCoV）抗体检测试剂盒（胶体金法）,,annotator A
+G3-0096,3004,HS4,变量命名提示：已配定剂量成药,"Praziquantel Tablet, Film-coated 600mg",Neglected tropical diseases,PHARMA_HS2_HS4,other_medicine,"Praziquantel Tablet, Film-coated 600mg",,annotator A
+G3-0097,3003,HS4,变量命名提示：未配定剂量药品,"Tafenoquine Tablet, Dispersible 50mg",Malaria,PHARMA_HS2_HS4,antimalarial,Tafenoquine,,annotator A
+G3-0098,3002,HS4,变量命名提示：血制品/疫苗类,"Efavirenz Capsules, hard 50mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Efavirenz Capsules, hard 50mg",,annotator A
+G3-0099,30,HS2,第30章 药品（合计）,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0100,3004,HS4,变量命名提示：已配定剂量成药,"Zidovudine Capsules, hard 100mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Zidovudine Capsules, hard 100mg",,annotator A
+G3-0101,3003,HS4,变量命名提示：未配定剂量药品,"Pyrimethamine/Sulfadoxine Tablet, Dispersible+Amodiaquine (hydrochloride) Tablet, Dispersible   25mg/500mg+153mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0102,29,HS2,第29章 有机化学品（合计）,Mifepristone Tablet + Misoprostol Tablet 200mg + 200mcg,Reproductive health,PHARMA_HS2_HS4,other_medicine,Mifepristone Tablet + Misoprostol Tablet 200mg + 200mcg,,annotator A
+G3-0103,3003,HS4,变量命名提示：未配定剂量药品,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0104,29,HS2,第29章 有机化学品（合计）,Cabotegravir Suspension for injection 600mg/3mL,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Cabotegravir Suspension for injection 600mg/3mL,,annotator A
+G3-0105,2941,HS4,变量命名提示：抗生素类,"Pyrimethamine/Sulfadoxine Tablet, Dispersible+Amodiaquine (hydrochloride) Tablet, Dispersible   12.5mg/250mg+76.5mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0106,901890,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,辐照灭菌医用一次性防护服（无菌型）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,辐照灭菌医用一次性防护服（无菌型）,,annotator A
+G3-0107,29,HS2,第29章 有机化学品（合计）,"Dihydroartemisinin/Piperaquine phosphate Tablet, Film-coated 80mg/640mg",Malaria,PHARMA_HS2_HS4,antimalarial,Dihydroartemisinin,,annotator A
+G3-0108,3002,HS4,变量命名提示：血制品/疫苗类,"Daclatasvir (dihydrochloride) Tablet, Film-coated 30 mg",Hepatitis B and C,PHARMA_HS2_HS4,other_medicine,"Daclatasvir (dihydrochloride) Tablet, Film-coated 30 mg",,annotator A
+G3-0109,2939,HS4,变量命名提示：青蒿素类 API 出口,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 25mg/500mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0110,30,HS2,第30章 药品（合计）,"Levofloxacin Tablet, Film-coated 500mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Levofloxacin Tablet, Film-coated 500mg",,annotator A
+G3-0111,30,HS2,第30章 药品（合计）,"Artemether/Lumefantrine Tablet, Dispersible 20mg/120mg",Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0112,2941,HS4,变量命名提示：抗生素类,Etravirine Tablet 25mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Etravirine Tablet 25mg,,annotator A
+G3-0113,902519,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用防护口罩（非无菌型）​,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用防护口罩（非无菌型）​,,annotator A
+G3-0114,2939,HS4,变量命名提示：青蒿素类 API 出口,"Efavirenz Tablet, Film-coated 600mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Efavirenz Tablet, Film-coated 600mg",,annotator A
+G3-0115,30,HS2,第30章 药品（合计）,Artesunate Powder for solution for injection 30mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0116,2939,HS4,变量命名提示：青蒿素类 API 出口,"Efavirenz Tablet, Film-coated 600mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Efavirenz Tablet, Film-coated 600mg",,annotator A
+G3-0117,30,HS2,第30章 药品（合计）,Artesunate Powder for solution for injection 60mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0118,29,HS2,第29章 有机化学品（合计）,Meropenem Powder for solution for injection 1g,Tuberculosis,PHARMA_HS2_HS4,other_medicine,Meropenem Powder for solution for injection 1g,,annotator A
+G3-0119,3002,HS4,变量命名提示：血制品/疫苗类,Artemether/Lumefantrine Tablet 80mg/480mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0120,3003,HS4,变量命名提示：未配定剂量药品,"Dolutegravir (sodium) Tablet, Film-coated 50mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Dolutegravir (sodium) Tablet, Film-coated 50mg",,annotator A
+G3-0121,3004,HS4,变量命名提示：已配定剂量成药,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0122,2939,HS4,变量命名提示：青蒿素类 API 出口,"Efavirenz/Lamivudine/Tenofovir disoproxil fumarate Tablet, Film-coated 400mg/300mg/300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Efavirenz/Lamivudine/Tenofovir disoproxil fumarate Tablet, Film-coated",,annotator A
+G3-0123,3002,HS4,变量命名提示：血制品/疫苗类,Amodiaquine (hydrochloride)/Artesunate Tablet 67.5mg/25mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0124,30,HS2,第30章 药品（合计）,"Darunavir (ethanolate)/Ritonavir Tablet, Film-coated 400mg/50mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Darunavir (ethanolate)/Ritonavir Tablet, Film-coated 400mg/50mg",,annotator A
+G3-0125,300590,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,非接触式红外体温仪,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,非接触式红外体温仪,,annotator A
+G3-0126,2941,HS4,变量命名提示：抗生素类,Ondansetron (hydrochloride) Solution for injection 8mg/4mL,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Ondansetron (hydrochloride) Solution for injection 8mg/4mL,,annotator A
+G3-0127,30,HS2,第30章 药品（合计）,Artesunate/Pyronaridine (phosphate) Granules for Oral suspension 20mg/60mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0128,30,HS2,第30章 药品（合计）,Rituximab concentrate for solution for infusion 100mg/10mL,Oncology,PHARMA_HS2_HS4,other_medicine,Rituximab concentrate for solution for infusion 100mg/10mL,,annotator A
+G3-0130,29,HS2,第29章 有机化学品（合计）,Lamivudine/Zidovudine Tablet + Nevirapine Tablet 150mg/300mg + 200mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Lamivudine/Zidovudine Tablet + Nevirapine Tablet 150mg/300mg + 200mg,,annotator A
+G3-0131,3004,HS4,变量命名提示：已配定剂量成药,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 25mg/500mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0132,3002,HS4,变量命名提示：血制品/疫苗类,"Zinc (sulfate) Tablet, Dispersible 20mg",Diarrhoea,PHARMA_HS2_HS4,other_medicine,"Zinc (sulfate) Tablet, Dispersible 20mg",,annotator A
+G3-0133,2941,HS4,变量命名提示：抗生素类,Amodiaquine (hydrochloride)/Artesunate Tablet 67.5mg/25mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0134,902519,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用医用普通口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用医用普通口罩,,annotator A
+G3-0135,3002,HS4,变量命名提示：血制品/疫苗类,"Dihydroartemisinin/Piperaquine phosphate Tablet, Film-coated 20mg/160mg",Malaria,PHARMA_HS2_HS4,antimalarial,Dihydroartemisinin,,annotator A
+G3-0136,3004,HS4,变量命名提示：已配定剂量成药,Trastuzumab Powder for concentrate for solution for infusion 420mg,Oncology,PHARMA_HS2_HS4,other_medicine,Trastuzumab Powder for concentrate for solution for infusion 420mg,,annotator A
+G3-0138,3002,HS4,变量命名提示：血制品/疫苗类,"Efavirenz/Emtricitabine/Tenofovir disoproxil fumarate Tablet, Film-coated 600mg/200mg/300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Efavirenz/Emtricitabine/Tenofovir disoproxil fumarate Tablet, Film-coated",,annotator A
+G3-0139,902519,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,新型冠状病毒（2019-nCoV）抗体检测试剂盒（胶体金法）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,新型冠状病毒（2019-nCoV）抗体检测试剂盒（胶体金法）,,annotator A
+G3-0140,300590,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用防护口罩(非无菌),医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用防护口罩(非无菌),,annotator A
+G3-0141,3002,HS4,变量命名提示：血制品/疫苗类,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 25mg/500mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0142,3004,HS4,变量命名提示：已配定剂量成药,Meropenem Powder for solution for injection 1g,Tuberculosis,PHARMA_HS2_HS4,other_medicine,Meropenem Powder for solution for injection 1g,,annotator A
+G3-0143,621010,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,普通医用口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,普通医用口罩,,annotator A
+G3-0144,3002,HS4,变量命名提示：血制品/疫苗类,"Ethambutol hydrochloride Tablet, Dispersible 100mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Ethambutol hydrochloride Tablet, Dispersible 100mg",,annotator A
+G3-0145,2941,HS4,变量命名提示：抗生素类,Artemether/Lumefantrine Tablet 80mg/480mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0146,2941,HS4,变量命名提示：抗生素类,"Isoniazid/Rifampicin Tablet, Film-coated 150mg/300mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Isoniazid/Rifampicin Tablet, Film-coated 150mg/300mg",,annotator A
+G3-0147,30,HS2,第30章 药品（合计）,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0148,3002,HS4,变量命名提示：血制品/疫苗类,"Ethinylestradiol/Levonorgestrel Tablet, Sugar coated + Ferrous (Fumarate) Tablet, Sugar coated 30mcg/150mcg + 75mg",Reproductive health,PHARMA_HS2_HS4,other_medicine,"Ethinylestradiol/Levonorgestrel Tablet, Sugar coated + Ferrous (Fumarate)",,annotator A
+G3-0150,3004,HS4,变量命名提示：已配定剂量成药,"Lamivudine/Nevirapine/Zidovudine Tablet, Dispersible 30mg/50mg/60mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Lamivudine/Nevirapine/Zidovudine Tablet, Dispersible 30mg/50mg/60mg",,annotator A
+G3-0151,2939,HS4,变量命名提示：青蒿素类 API 出口,"Primaquine (phosphate) Tablet, Film-coated 15mg",Malaria,PHARMA_HS2_HS4,antimalarial,Primaquine,,annotator A
+G3-0152,30,HS2,第30章 药品（合计）,"Isoniazid/Pyridoxine hydrochloride/Sulfamethoxazole/Trimethoprim Tablet, Film-coated 300mg/25mg/800mg/160mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Isoniazid/Pyridoxine hydrochloride/Sulfamethoxazole/Trimethoprim Tablet,",,annotator A
+G3-0153,3004,HS4,变量命名提示：已配定剂量成药,Artesunate Powder for solution for injection 120 mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0154,29,HS2,第29章 有机化学品（合计）,Albendazole Tablet 400mg,Neglected tropical diseases,PHARMA_HS2_HS4,other_medicine,Albendazole Tablet 400mg,,annotator A
+G3-0155,380894,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,新生儿呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,新生儿呼吸机,,annotator A
+G3-0156,30,HS2,第30章 药品（合计）,"Cycloserine Capsules, hard 250mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Cycloserine Capsules, hard 250mg",,annotator A
+G3-0157,901890,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用防护口罩（非无菌型）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用防护口罩（非无菌型）,,annotator A
+G3-0158,902580,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用外科口罩帽子,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用外科口罩帽子,,annotator A
+G3-0160,30,HS2,第30章 药品（合计）,"Protionamide Tablet, Film-coated 250mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Protionamide Tablet, Film-coated 250mg",,annotator A
+G3-0161,3002,HS4,变量命名提示：血制品/疫苗类,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 12.50mg/250mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0162,2941,HS4,变量命名提示：抗生素类,"Isoniazid/Rifampicin Tablet, Film-coated 75mg/150mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Isoniazid/Rifampicin Tablet, Film-coated 75mg/150mg",,annotator A
+G3-0163,901890,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用无菌医用外科口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用无菌医用外科口罩,,annotator A
+G3-0164,3004,HS4,变量命名提示：已配定剂量成药,"Daclatasvir (dihydrochloride) Tablet, Film-coated 60mg",Hepatitis B and C,PHARMA_HS2_HS4,other_medicine,"Daclatasvir (dihydrochloride) Tablet, Film-coated 60mg",,annotator A
+G3-0165,3002,HS4,变量命名提示：血制品/疫苗类,Amodiaquine (hydrochloride)/Artesunate Tablet 270mg/100mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0166,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,非接触红外体温计（疫情应急产品）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,非接触红外体温计（疫情应急产品）,,annotator A
+G3-0167,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用医用外科口罩（非无菌型）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用医用外科口罩（非无菌型）,,annotator A
+G3-0168,2941,HS4,变量命名提示：抗生素类,"Abacavir (sulfate)/Lamivudine Tablet, Film-coated 600mg/300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Abacavir (sulfate)/Lamivudine Tablet, Film-coated 600mg/300mg",,annotator A
+G3-0169,380894,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,表皮式红外体温计,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,表皮式红外体温计,,annotator A
+G3-0170,3004,HS4,变量命名提示：已配定剂量成药,"Lamivudine/Zidovudine Tablet, Film-coated 150mg/300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Lamivudine/Zidovudine Tablet, Film-coated 150mg/300mg",,annotator A
+G3-0172,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用口罩帽子,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用口罩帽子,,annotator A
+G3-0173,3004,HS4,变量命名提示：已配定剂量成药,Amodiaquine (hydrochloride)/Artesunate Tablet 135mg/50mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0174,3003,HS4,变量命名提示：未配定剂量药品,"Abacavir (Sulfate), Dolutegravir (Sodium), and Lamivudine Tablets",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Abacavir (Sulfate), Dolutegravir (Sodium), and Lamivudine Tablets",,annotator A
+G3-0175,3002,HS4,变量命名提示：血制品/疫苗类,Artemether/Lumefantrine Tablet 80mg/480mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0176,300590,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用普通医用口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用普通医用口罩,,annotator A
+G3-0177,3003,HS4,变量命名提示：未配定剂量药品,"Pyrimethamine/Sulfadoxine Tablet, Dispersible + Amodiaquine (hydrochloride) Tablet, Dispersible 25mg/500mg + 150mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0178,30,HS2,第30章 药品（合计）,"Entecavir Tablet, Film-coated 1mg",Hepatitis B and C,PHARMA_HS2_HS4,other_medicine,"Entecavir Tablet, Film-coated 1mg",,annotator A
+G3-0179,3004,HS4,变量命名提示：已配定剂量成药,"Dihydroartemisinin/Piperaquine phosphate Tablet, Dispersible 30mg/240mg",Malaria,PHARMA_HS2_HS4,antimalarial,Dihydroartemisinin,,annotator A
+G3-0180,3004,HS4,变量命名提示：已配定剂量成药,"Efavirenz Tablet, Film-coated 600mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Efavirenz Tablet, Film-coated 600mg",,annotator A
+G3-0181,30,HS2,第30章 药品（合计）,Amodiaquine (hydrochloride)/Artesunate Tablet 67.5mg/25mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0182,30,HS2,第30章 药品（合计）,"Ethinylestradiol/Levonorgestrel Tablet, Sugar coated + Placebo Tablet, Film-coated 30mcg/150mcg + 0mg",Reproductive health,PHARMA_HS2_HS4,other_medicine,"Ethinylestradiol/Levonorgestrel Tablet, Sugar coated + Placebo Tablet,",,annotator A
+G3-0184,3002,HS4,变量命名提示：血制品/疫苗类,"Lamivudine Tablet, Film-coated 300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Lamivudine Tablet, Film-coated 300mg",,annotator A
+G3-0185,29,HS2,第29章 有机化学品（合计）,Amodiaquine (hydrochloride)/Artesunate Tablet 67.5mg/25mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0186,3002,HS4,变量命名提示：血制品/疫苗类,"Lopinavir/Ritonavir Tablet, Film-coated 100mg/25mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Lopinavir/Ritonavir Tablet, Film-coated 100mg/25mg",,annotator A
+G3-0187,30,HS2,第30章 药品（合计）,Artesunate Powder for solution for injection 30mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0188,2939,HS4,变量命名提示：青蒿素类 API 出口,Etravirine Tablet 100mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Etravirine Tablet 100mg,,annotator A
+G3-0189,3004,HS4,变量命名提示：已配定剂量成药,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 12.50mg/250mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0190,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,红外线额温枪,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,红外线额温枪,,annotator A
+G3-0191,29,HS2,第29章 有机化学品（合计）,Artemether/Lumefantrine Tablet 80mg/480mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0192,2941,HS4,变量命名提示：抗生素类,Insulin Human Solution for injection 100IU/ml,Diabetes,PHARMA_HS2_HS4,other_medicine,Insulin Human Solution for injection 100IU/ml,,annotator A
+G3-0193,2939,HS4,变量命名提示：青蒿素类 API 出口,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0194,3002,HS4,变量命名提示：血制品/疫苗类,"Nevirapine Suspension, Oral 50mg/5mL",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Nevirapine Suspension, Oral 50mg/5mL",,annotator A
+G3-0195,630790,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用医用口罩（非外科用）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用医用口罩（非外科用）,,annotator A
+G3-0196,2939,HS4,变量命名提示：青蒿素类 API 出口,"Efavirenz Tablet, Film-coated 600mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Efavirenz Tablet, Film-coated 600mg",,annotator A
+G3-0197,902580,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用一次性防护服套件,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用一次性防护服套件,,annotator A
+G3-0198,3004,HS4,变量命名提示：已配定剂量成药,Sulfamethoxazole/Trimethoprim Tablet 800mg/160mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Sulfamethoxazole/Trimethoprim Tablet 800mg/160mg,,annotator A
+G3-0199,3004,HS4,变量命名提示：已配定剂量成药,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 12.50mg/250mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0200,2941,HS4,变量命名提示：抗生素类,"Lamivudine/Tenofovir disoproxil fumarate Tablet, Film-coated 300mg/300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Lamivudine/Tenofovir disoproxil fumarate Tablet, Film-coated 300mg/300mg",,annotator A
+G3-0201,300590,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用一次性防护服（非无菌）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用一次性防护服（非无菌）,,annotator A
+G3-0202,3002,HS4,变量命名提示：血制品/疫苗类,"Levonorgestrel Tablet, Film-coated 0.03mg",Reproductive health,PHARMA_HS2_HS4,other_medicine,"Levonorgestrel Tablet, Film-coated 0.03mg",,annotator A
+G3-0204,2941,HS4,变量命名提示：抗生素类,Pyrazinamide Tablet 500mg,Tuberculosis,PHARMA_HS2_HS4,other_medicine,Pyrazinamide Tablet 500mg,,annotator A
+G3-0205,30,HS2,第30章 药品（合计）,"Dihydroartemisinin/Piperaquine phosphate Tablet, Dispersible 20mg/160mg",Malaria,PHARMA_HS2_HS4,antimalarial,Dihydroartemisinin,,annotator A
+G3-0206,3004,HS4,变量命名提示：已配定剂量成药,"Efavirenz Tablet, Film-coated 600mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Efavirenz Tablet, Film-coated 600mg",,annotator A
+G3-0208,30,HS2,第30章 药品（合计）,"Levofloxacin Tablet, Film-coated 250mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Levofloxacin Tablet, Film-coated 250mg",,annotator A
+G3-0209,380894,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,单水平持续正压呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,单水平持续正压呼吸机,,annotator A
+G3-0210,901890,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,单水平持续正压呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,单水平持续正压呼吸机,,annotator A
+G3-0211,901920,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,额式红外体温计,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,额式红外体温计,,annotator A
+G3-0212,30,HS2,第30章 药品（合计）,Efavirenz Tablet 200mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Efavirenz Tablet 200mg,,annotator A
+G3-0213,30,HS2,第30章 药品（合计）,"Artemether/Lumefantrine Tablet, Dispersible 20mg/120mg",Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0215,30,HS2,第30章 药品（合计）,"Pyrimethamine/Sulfadoxine Tablet, Dispersible + Amodiaquine (hydrochloride) Tablet, Dispersible 12.5mg/250mg + 75mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0216,901890,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,耳腔式医用红外体温计,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,耳腔式医用红外体温计,,annotator A
+G3-0217,621010,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用医用口罩帽子,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用医用口罩帽子,,annotator A
+G3-0218,2941,HS4,变量命名提示：抗生素类,"Ethionamide Tablet, Film-coated 250mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Ethionamide Tablet, Film-coated 250mg",,annotator A
+G3-0219,30,HS2,第30章 药品（合计）,Pyrimethamine/Sulfadoxine Tablet 25mg/500mg,Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0220,2941,HS4,变量命名提示：抗生素类,Efavirenz/Emtricitabine/Tenofovir disoproxil fumarate Tablet 600mg/200mg/300mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Efavirenz/Emtricitabine/Tenofovir disoproxil fumarate Tablet 600mg/200mg/300mg,,annotator A
+G3-0221,3004,HS4,变量命名提示：已配定剂量成药,Artesunate Powder for solution for injection 30mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0222,2941,HS4,变量命名提示：抗生素类,Etravirine Tablet 100mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Etravirine Tablet 100mg,,annotator A
+G3-0223,3002,HS4,变量命名提示：血制品/疫苗类,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0224,901920,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用医用外科口罩（无菌型）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用医用外科口罩（无菌型）,,annotator A
+G3-0225,2941,HS4,变量命名提示：抗生素类,"Pyrimethamine/Sulfadoxine Tablet, Dispersible + Amodiaquine (hydrochloride) Tablet, Dispersible 12.5mg/250mg + 76.5mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0226,621010,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,正压呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,正压呼吸机,,annotator A
+G3-0227,30,HS2,第30章 药品（合计）,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 12.5mg/250mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0228,901890,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用医用口罩(非无菌型）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用医用口罩(非无菌型）,,annotator A
+G3-0229,901920,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用无源菌医用口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用无源菌医用口罩,,annotator A
+G3-0230,902519,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用口罩（非无菌）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用口罩（非无菌）,,annotator A
+G3-0231,3003,HS4,变量命名提示：未配定剂量药品,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 12.50mg/250mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0232,30,HS2,第30章 药品（合计）,"Levofloxacin Tablet, Dispersible 100mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Levofloxacin Tablet, Dispersible 100mg",,annotator A
+G3-0233,901920,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,红外线体温计,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,红外线体温计,,annotator A
+G3-0234,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,双水平无创呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,双水平无创呼吸机,,annotator A
+G3-0235,380894,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用普通医用口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用普通医用口罩,,annotator A
+G3-0236,2939,HS4,变量命名提示：青蒿素类 API 出口,Lamivudine/Zidovudine Tablet + Nevirapine Tablet 150mg/300mg + 200mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Lamivudine/Zidovudine Tablet + Nevirapine Tablet 150mg/300mg + 200mg,,annotator A
+G3-0237,901890,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用外科口罩帽子,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用外科口罩帽子,,annotator A
+G3-0238,3002,HS4,变量命名提示：血制品/疫苗类,"Emtricitabine/Tenofovir disoproxil fumarate Tablet, Film-coated 200mg/300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Emtricitabine/Tenofovir disoproxil fumarate Tablet, Film-coated 200mg/300mg",,annotator A
+G3-0239,902519,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用一次性使用防护服（非无菌型）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用一次性使用防护服（非无菌型）,,annotator A
+G3-0240,2939,HS4,变量命名提示：青蒿素类 API 出口,Insulin Glargine Solution for injection 100 U/mL,Diabetes,PHARMA_HS2_HS4,other_medicine,Insulin Glargine Solution for injection 100 U/mL,,annotator A
+G3-0241,30,HS2,第30章 药品（合计）,Pyrimethamine/Sulfadoxine Tablet 25mg/500mg,Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0242,630790,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,新型冠状病毒（2019-nCoV）IgM抗体检测试剂盒（胶体金法）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,新型冠状病毒（2019-nCoV）IgM抗体检测试剂盒（胶体金法）,,annotator A
+G3-0243,30,HS2,第30章 药品（合计）,Artesunate Powder for solution for injection 120mg/vial,Malaria,PHARMA_HS2_HS4,antimalarial,Artesunate,,annotator A
+G3-0244,30,HS2,第30章 药品（合计）,Nicotine Patch 10mg/16 hours,Disorders caused by tobacco use,PHARMA_HS2_HS4,other_medicine,Nicotine Patch 10mg/16 hours,,annotator A
+G3-0245,300590,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,非接触式红外体温仪,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,非接触式红外体温仪,,annotator A
+G3-0246,2939,HS4,变量命名提示：青蒿素类 API 出口,Dexamethasone (sodium phosphate) Solution for injection 4mg/ml,Covid-19,PHARMA_HS2_HS4,other_medicine,Dexamethasone (sodium phosphate) Solution for injection 4mg/ml,,annotator A
+G3-0247,3004,HS4,变量命名提示：已配定剂量成药,"Pyrimethamine/Sulfadoxine Tablet, Dispersible+Amodiaquine (hydrochloride) Tablet, Dispersible   25mg/500mg+153mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0248,380894,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用防护口罩（无菌型）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用防护口罩（无菌型）,,annotator A
+G3-0249,3004,HS4,变量命名提示：已配定剂量成药,Artemether/Lumefantrine Tablet 20mg/120mg,Malaria,PHARMA_HS2_HS4,antimalarial,Artemether,,annotator A
+G3-0250,2941,HS4,变量命名提示：抗生素类,Zinc (sulfate) Syrup 10mg/5ml,Diarrhoea,PHARMA_HS2_HS4,other_medicine,Zinc (sulfate) Syrup 10mg/5ml,,annotator A
+G3-0251,29,HS2,第29章 有机化学品（合计）,Amodiaquine (hydrochloride)/Artesunate Tablet 270mg/100mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0252,3002,HS4,变量命名提示：血制品/疫苗类,Lamivudine/Nevirapine/Stavudine Tablet 150g/200mg/40mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Lamivudine/Nevirapine/Stavudine Tablet 150g/200mg/40mg,,annotator A
+G3-0253,902580,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用一次性防护服（非无菌）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用一次性防护服（非无菌）,,annotator A
+G3-0254,300590,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,红外线耳式体温计,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,红外线耳式体温计,,annotator A
+G3-0255,29,HS2,第29章 有机化学品（合计）,"Pyrimethamine/Sulfadoxine Tablet, Dispersible 12.5mg/250mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0256,901920,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用医用口罩（医用普通口罩）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用医用口罩（医用普通口罩）,,annotator A
+G3-0257,902519,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,普通医用口罩（医用护理口罩）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,普通医用口罩（医用护理口罩）,,annotator A
+G3-0258,3002,HS4,变量命名提示：血制品/疫苗类,Emtricitabine/Tenofovir disoproxil fumarate Tablet 200mg/300mg,HIV/AIDS,PHARMA_HS2_HS4,other_medicine,Emtricitabine/Tenofovir disoproxil fumarate Tablet 200mg/300mg,,annotator A
+G3-0259,621010,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,六项呼吸道病毒核酸检测试剂盒（恒温扩增芯片法）,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,六项呼吸道病毒核酸检测试剂盒（恒温扩增芯片法）,,annotator A
+G3-0260,3002,HS4,变量命名提示：血制品/疫苗类,"Lamivudine Solution, Oral 10mg/ml",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Lamivudine Solution, Oral 10mg/ml",,annotator A
+G3-0261,29,HS2,第29章 有机化学品（合计）,"Dihydroartemisinin/Piperaquine phosphate Tablet, Dispersible 20mg/160mg",Malaria,PHARMA_HS2_HS4,antimalarial,Dihydroartemisinin,,annotator A
+G3-0262,630790,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,红外额温快筛仪,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,红外额温快筛仪,,annotator A
+G3-0263,392620,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,一次性使用无菌口罩,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,一次性使用无菌口罩,,annotator A
+G3-0264,3003,HS4,变量命名提示：未配定剂量药品,"Isoniazid/Rifampicin Capsules, hard 150mg/300mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Isoniazid/Rifampicin Capsules, hard 150mg/300mg",,annotator A
+G3-0265,621010,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,气控呼吸机,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,气控呼吸机,,annotator A
+G3-0266,30,HS2,第30章 药品（合计）,"Abacavir (sulfate)/Lamivudine Tablet, Film-coated 600mg/300mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Abacavir (sulfate)/Lamivudine Tablet, Film-coated 600mg/300mg",,annotator A
+G3-0267,3004,HS4,变量命名提示：已配定剂量成药,"Pyrimethamine/Sulfadoxine Tablet, Dispersible+Amodiaquine (hydrochloride) Tablet, Dispersible   12.50mg/250mg+76.5mg",Malaria,PHARMA_HS2_HS4,antimalarial,Pyrimethamine,,annotator A
+G3-0268,30,HS2,第30章 药品（合计）,"Protionamide Tablet, Film-coated 250mg",Tuberculosis,PHARMA_HS2_HS4,other_medicine,"Protionamide Tablet, Film-coated 250mg",,annotator A
+G3-0269,2941,HS4,变量命名提示：抗生素类,Amodiaquine (hydrochloride)/Artesunate Tablet 135mg/50mg,Malaria,PHARMA_HS2_HS4,antimalarial,Amodiaquine,,annotator A
+G3-0270,621010,HS6,2020 出口管制小样中的 PPE / 器械类 HS6；partnerISO 原始为空,医用红外额温计,医疗器械 / 防护用品（非抗疟药）,PPE_HS6,other_medicine,医用红外额温计,,annotator A
+G3-0272,3002,HS4,变量命名提示：血制品/疫苗类,"Dolutegravir (sodium) Tablet, Film-coated 50mg",HIV/AIDS,PHARMA_HS2_HS4,other_medicine,"Dolutegravir (sodium) Tablet, Film-coated 50mg",,annotator A

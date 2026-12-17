@@ -1,0 +1,26 @@
+套,unit_id,A标签,B标签,对象,A依据,B依据
+G1,G1-0002,same,different,"厦门万泰凯瑞生物技术有限公司 ↔ Beijing Wantai Biological Pharmacy Enterprise Co., Ltd (English version_for history purposes only)","Xiamen Wantai Cary Biotechnology Co., Ltd.（母公司为 Beijing Wantai Biological Pharmacy Enterprise Co., Ltd.）","Xiamen Wantai Cary Biotechnology Co., Ltd.（B列是北京万泰的子公司，C列是母公司英文名，两个不同公司）"
+G1,G1-0011,different,uncertain,"浙江巴泰医疗科技有限公司 ↔ Zhejiang Xianju Pharmaceutical Co., Ltd.",未查到官方英文名,未查到官方英文名（B、C两列都是中国企业，无法确认是不是同一家）
+G1,G1-0015,different,uncertain,上海之江生物科技股份有限公司 ↔ Shanghai Dahua (Changzheng Farm Road),"Shanghai ZJ Bio-Tech Co., Ltd.（科创板招股书）",未查到官方英文名（B、C两列都是中国企业，无法确认是不是同一家）
+G1,G1-0019,different,uncertain,"江苏华东医疗器械实业有限公司 ↔ Jiangsu Lianhuan Pharmaceutical Co., Ltd.",未查到官方英文名,未查到官方英文名（B、C两列都是中国企业，无法确认是不是同一家）
+G1,G1-0023,different,uncertain,安徽鸿润（集团）股份有限公司 ↔ Anhui Biochem Bio-Pharmaceutical Co Ltd,未查到官方英文名,未查到官方英文名（B、C两列都是中国企业，无法确认是不是同一家）
+G1,G1-0035,different,uncertain,上海净宜医疗用品有限公司 ↔ Shanghai Desano (Binhai Road),未查到官方英文名,未查到官方英文名（B、C两列都是中国企业，无法确认是不是同一家）
+G1,G1-0133,uncertain,same,Micro Labs (Chennai) ↔ Micro Labs (Race Course Road),Micro Labs（同集团，但两处厂区是否为同一注册主体未能确认）,Micro Labs Limited（同一个公司，C列括号里是厂区写法）
+G1,G1-0135,different,same,Ipca (Athal) ↔ Ipca (Corp),Ipca（同一集团，但厂区/注册主体不同）,Ipca（同一个公司，C列括号里是厂区标注）
+G1,G1-0137,different,same,"Mylan (Jubilee Hills, Hyderabad and Corp) ↔ Mylan (Matoda)",Mylan（同一集团，但厂区/注册主体不同）,Mylan（同一个公司，C列括号里是厂区标注）
+G1,G1-0141,different,same,Hetero Labs (Unit 5 Polepally) ↔ Hetero Labs (Unit III Jeedimetla - FPP),Hetero Labs（同一集团，但厂区/注册主体不同）,Hetero Labs（同一个公司，C列括号里是厂区标注）
+G1,G1-0145,different,same,Mylan (Matoda) ↔ Mylan Laboratories Limited (Medak),Mylan Laboratories Limited（同一集团，但厂区/注册主体不同）,Mylan（同一个公司，C列括号里是厂区标注）
+G1,G1-0148,different,same,Hetero Labs (Unit 5 Polepally) ↔ Hetero Labs Limited (Sanath Nagar - Corp),Hetero Labs Limited（同一集团，但厂区/注册主体不同）,Hetero Labs（同一个公司，C列括号里是厂区标注）
+G1,G1-0149,different,same,Hetero Labs (Hetero House) ↔ Hetero Labs (Unit III Jeedimetla - FPP),Hetero Labs（同一集团，但厂区/注册主体不同）,Hetero Labs（同一个公司，C列括号里是厂区标注）
+G1,G1-0150,different,same,Hetero Labs (Hetero House) ↔ Hetero Labs (Unit 5 Polepally),Hetero Labs（同一集团，但厂区/注册主体不同）,Hetero Labs（同一个公司，C列括号里是厂区标注）
+G1,G1-0156,different,same,"Mylan (Jubilee Hills, Hyderabad and Corp) ↔ Mylan Laboratories Limited (Medak)",Mylan Laboratories Limited（同一集团，但厂区/注册主体不同）,Mylan（同一个公司，C列括号里是厂区标注）
+G1,G1-0159,different,same,Hetero Labs (Sanath Nagar - Corp) ↔ Hetero Labs (Unit III Jeedimetla - FPP),Hetero Labs（同一集团，但厂区/注册主体不同）,Hetero Labs（同一个公司，C列括号里是厂区标注）
+G1,G1-0161,different,same,Hetero Labs (Sanath Nagar - Corp) ↔ Hetero Labs (Unit 5 Polepally),Hetero Labs（同一集团，但厂区/注册主体不同）,Hetero Labs（同一个公司，C列括号里是厂区标注）
+G1,G1-0221,different,same,Hetero Labs Limited (Sanath Nagar - Corp) ↔ Hetero Labs (Unit 5 Polepally),Hetero Labs Limited（同一集团，但厂区/注册主体不同）,Hetero Labs Limited（同一个公司，C列括号里是厂区标注）
+G2,G2-0091,status_only,explicit_timepoint,"Chinese Government dispatches 13th medical team to Lokossa, Natitingou, Cotonou, and Kandi","Since 1978, the Health and Welfare Commission of China’s Ningxia Hui Autonomous Region (请宁夏卫健委与) has been sending medical teams to Benin every two years",put into use in April 1997
+G2,G2-0101,status_only,explicit_timepoint,ICBC contributes $52.4 million to EUR 395 million syndicated loan for Bursa Integrated Health Campus Project,"In 2016, ICBC contributed $52.4 million to a EUR 395 million syndicated loan agreement with Bursa Sağlık Yatırım A.Ş","The campus was officially inaugurated on June 20, 2019."
+G2,G2-0236,status_only,explicit_timepoint,Zhejiang Chinese Medical University donates equipment and dispatches doctors to support China-Romania Traditional Chinese Medicine Center,"In 2017, the Zhejiang Chinese Medical University and the Vasile Goldiș Western University of Arad (Romanian: Universitatea de Vest """"Vasile Goldiș"""") jointly established the China-Romania Traditional Chinese Medicine Center","It was officially opened on December 10, 2019."
+G2,G2-0264,status_only,explicit_timepoint,Chinese Government provides grant for China-Guinea Malaria Control Center Project,"On August 24 and 28, 2009, the Chinese Government and the Republic of Guinea signed letters of exchange related to the China-Guinea Malaria Control Center Project (中国-几内亚疟疾防治中心.or le centre antipaludique)","On November 6, 2009, the center was officially inaugurated at the Ignace Dean Hospital."
+G2,G2-0289,explicit_timepoint,status_only,Chinese Government provides grant for Praia Central Hospital Surgical Ward Construction Project,"A foundation-laying ceremony took place on July 8, 2003.","A foundation-laying ceremony took place on July 8, 2003."
+G3,G3-0002,other_medicine,undetermined,"Miltefosine Capsules, hard 50 mg / Neglected tropical diseases","Miltefosine Capsules, hard 50 mg",Miltefosine
+G3,G3-0096,other_medicine,undetermined,"Praziquantel Tablet, Film-coated 600mg / Neglected tropical diseases","Praziquantel Tablet, Film-coated 600mg",Praziquantel

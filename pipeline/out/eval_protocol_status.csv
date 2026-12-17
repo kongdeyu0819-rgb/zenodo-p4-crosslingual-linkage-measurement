@@ -1,0 +1,6 @@
+﻿指标,参照,当前,伪造
+precision/recall/F1/PR-AUC,人工金标准(adjudicated),待κ≥0.8后计算,否
+人工复核负担(需复核比例),三态阈值,阈值待标定,否
+跨模型/跨版本稳定性,多模型并列,付费suspended，本地兜底,否
+成本与延迟,cost_ledger/响应时长,冻结批次 usage 可得,否
+消融(编辑距离/Jaro/TFIDF/嵌入/LLM/无AI),逐模块开关,基线分已算，F1待金标准,否

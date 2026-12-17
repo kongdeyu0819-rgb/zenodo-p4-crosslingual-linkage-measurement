@@ -1,0 +1,55 @@
+# P4 方法管道固定配置 v1.0（与 SAP.md 同版本，冻结 2026-12-07）
+seed: 20261128
+config_version: "1.0.0"
+
+# 冻结启动包（只读）
+pack_root: "D:\\D\\我的论文\\新设计全球卫生\\AI语料与金标准启动包_2026-11-28"
+corpus:
+  g1_pairs: "corpus/entity/g1_candidate_pairs.csv"
+  g2_text: "corpus/date/gcdf_health_text.csv"
+  g3_units: "corpus/hs6/g3_units_with_evidence.csv"
+  hs_scope: "corpus/hs6/hs_code_scope.csv"
+  pq_product_evidence: "corpus/hs6/pq_product_evidence.csv"
+  nmpa_product_evidence: "corpus/hs6/nmpa_product_evidence.csv"
+model_outputs:
+  G1: "annotation_workbench/模型输出_隔离_G1.jsonl"
+  G2: "annotation_workbench/模型输出_隔离_G2.jsonl"
+  G3: "annotation_workbench/模型输出_隔离_G3.jsonl"
+
+# 模型（付费 API suspended -> 本地开源兜底为可复跑核心）
+llm:
+  primary_model: "deepseek/deepseek-v4-pro-0813"   # 已产出 980 条成功批次，冻结用于评估
+  status: "billing_suspended_2026-12-03"            # 不充值、不重试
+  fallback:
+    enabled: true
+    base_url: "http://127.0.0.1:23333/v1"
+    model: "deepseek-v3.2(free)"                    # 权重版本须随复现包记录
+  temperature: 0
+  top_p: 1
+  seed: 20261128
+
+# 本地开源嵌入模型兜底（断网/API 变更可复跑）
+embedding:
+  primary: "BGE-M3"      # 若本机未下载则自动降级
+  fallback: "LaBSE"
+  cache_dir: "./model_cache"
+  note: "固定模型版本与权重哈希写入复现包；首用需联网下载，之后离线可跑"
+
+# 三态阈值（待金标准 κ≥0.8 后标定，当前留空，禁止人工拍脑袋）
+tri_state:
+  auto_accept: null      # 由金标准标定
+  human_review: null
+  reject: null
+  requires_kappa: 0.8
+
+# 误差传播错分率水平（预先固定）
+misclassification_rates: [0.05, 0.10, 0.20]
+
+# 评估基线（预先固定）
+baselines: ["edit_distance", "jaro_winkler", "tfidf", "embedding_only", "llm_only", "traditional_no_ai"]
+
+# 分层维度
+strata:
+  G1: ["B1_seed_anchor", "B2_geo_token", "B3_one_factory_many_names", "B4_cross_list_near_duplicate", "B5_random_cross"]
+  G2: ["S1_official_date", "S2_missing_date_text_has_date_token", "S3_missing_date_no_token"]
+  G3: ["PHARMA_HS2_HS4", "PPE_HS6"]

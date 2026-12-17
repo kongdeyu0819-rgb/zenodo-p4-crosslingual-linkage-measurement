@@ -1,0 +1,446 @@
+pair_id,zh,en,blocker,context_a,context_b,source_a,source_b,label_A,evidence_span_A,confidence_A,annotator_A
+G1-0001,广州万孚生物技术股份有限公司,"Guangzhou Wondfo Biotech Co., Ltd",B1_seed_anchor,NMPA 2020 公告5号附件,WHO PQ / CRP 英文申请人,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,"Guangzhou Wondfo Biotech Co., Ltd.（巨潮资讯网公告）",,annotator A
+G1-0002,厦门万泰凯瑞生物技术有限公司,"Beijing Wantai Biological Pharmacy Enterprise Co., Ltd (English version_for history purposes only)",B1_seed_anchor,NMPA 2020 公告5号附件,WHO PQ / CRP 英文申请人,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,"Xiamen Wantai Cary Biotechnology Co., Ltd.（母公司为 Beijing Wantai Biological Pharmacy Enterprise Co., Ltd.）",,annotator A
+G1-0003,安邦（厦门）生物科技有限公司,"ABON Biopharm (Hangzhou) CO.,LTD",B1_seed_anchor,NMPA 2020 公告5号附件,WHO PQ / CRP 英文申请人,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Anbang (Xiamen) Biotechnology Co., Ltd.（与C列 ABON Biopharm (Hangzhou) 艾博生物医药（杭州）不是同一法人）",,annotator A
+G1-0004,上海科华生物工程股份有限公司,"Shanghai Kehua Bio-engineering Co., Ltd.",B1_seed_anchor,NMPA 2020 公告5号附件,WHO PQ / CRP 英文申请人,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,"Shanghai Kehua Bio-engineering Co., Ltd.（上交所公告）",,annotator A
+G1-0005,杭州优思达生物技术有限公司,"SD Biosensor, Inc.",B1_seed_anchor,NMPA 2020 公告5号附件,WHO PQ / CRP 英文申请人,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Ustar Biotechnologies (Hangzhou) Co., Ltd.（官网 bioustar.com）",,annotator A
+G1-0006,迈克生物股份有限公司,Aurobindo Pharma Ltd,B1_seed_anchor,NMPA 2020 公告5号附件,WHO PQ / CRP 英文申请人,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Maccura Biotechnology Co., Ltd.（深交所公告）",,annotator A
+G1-0007,中山大学达安基因股份有限公司,Aurobindo Pharma Ltd,B1_seed_anchor,NMPA 2020 公告5号附件,WHO PQ / CRP 英文申请人,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"DAAN Gene Co., Ltd. of Sun Yat-sen University（深交所公告）",,annotator A
+G1-0008,上海之江生物科技股份有限公司,Aurobindo Pharma Ltd,B1_seed_anchor,NMPA 2020 公告5号附件,WHO PQ / CRP 英文申请人,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai ZJ Bio-Tech Co., Ltd.（科创板招股书）",,annotator A
+G1-0009,圣湘生物科技股份有限公司,Aurobindo Pharma Ltd,B1_seed_anchor,NMPA 2020 公告5号附件,WHO PQ / CRP 英文申请人,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Sansure Biotech Inc.（科创板招股书）,,annotator A
+G1-0010,华大生物科技（武汉）有限公司,Aurobindo Pharma Ltd,B1_seed_anchor,NMPA 2020 公告5号附件,WHO PQ / CRP 英文申请人,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"BGI Biotechnology (Wuhan) Co., Ltd.（官网）",,annotator A
+G1-0011,浙江巴泰医疗科技有限公司,"Zhejiang Xianju Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0012,浙江伊鲁博生物科技有限公司,"Zhejiang Xianju Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0013,浙江健拓医疗仪器科技有限公司,"Zhejiang Xianju Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0014,浙江邦立医药用品有限公司,"Zhejiang Xianju Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0015,上海之江生物科技股份有限公司,Shanghai Dahua (Changzheng Farm Road),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai ZJ Bio-Tech Co., Ltd.（科创板招股书）",,annotator A
+G1-0016,上海仁度生物科技有限公司,Shanghai Dahua (Changzheng Farm Road),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai Rendu Biotechnology Co., Ltd.（科创板招股书）",,annotator A
+G1-0017,美迪康医用材料（上海）有限公司,Shanghai Dahua (Changzheng Farm Road),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0018,上海净宜医疗用品有限公司,Shanghai Dahua (Changzheng Farm Road),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0019,江苏华东医疗器械实业有限公司,"Jiangsu Lianhuan Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=江苏,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0020,江苏康宝医疗器械有限公司,"Jiangsu Lianhuan Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=江苏,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0021,江苏奇力康皮肤药业有限公司,"Jiangsu Lianhuan Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=江苏,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0022,江苏鱼跃医疗设备股份有限公司,"Jiangsu Lianhuan Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=江苏,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Jiangsu Yuyue Medical Equipment & Supply Co., Ltd.（深交所公告）",,annotator A
+G1-0023,安徽鸿润（集团）股份有限公司,Anhui Biochem Bio-Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=安徽,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0024,安徽嘉海服饰有限公司,Anhui Biochem Bio-Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=安徽,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0025,安徽爱维迈德医疗用品有限公司,Anhui Biochem Bio-Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=安徽,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0026,安徽富美医疗科技有限公司,Anhui Biochem Bio-Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=安徽,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0027,大连海龙骨科器械有限公司,"Sinovac (Dalian) Vaccine Technology Co., Ltd.",B2_geo_token,地名阻塞=大连,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0028,鑫海合星科技（大连）有限公司,"Sinovac (Dalian) Vaccine Technology Co., Ltd.",B2_geo_token,地名阻塞=大连,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0029,大连新新服装制造有限公司,"Sinovac (Dalian) Vaccine Technology Co., Ltd.",B2_geo_token,地名阻塞=大连,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0030,大连精准医疗器械有限公司,"Sinovac (Dalian) Vaccine Technology Co., Ltd.",B2_geo_token,地名阻塞=大连,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0031,湖南葆利康医疗器械有限公司,Hunan  KYF Pharmaceutical Co. Ltd.,B2_geo_token,地名阻塞=湖南,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0032,湖南金六谷药业有限公司,Hunan  KYF Pharmaceutical Co. Ltd.,B2_geo_token,地名阻塞=湖南,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0033,湖南明康中锦医疗科技发展有限公司,Hunan  KYF Pharmaceutical Co. Ltd.,B2_geo_token,地名阻塞=湖南,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0034,湖南一喜科技服务有限公司,Hunan  KYF Pharmaceutical Co. Ltd.,B2_geo_token,地名阻塞=湖南,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0035,上海净宜医疗用品有限公司,Shanghai Desano (Binhai Road),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0036,上海仁度生物科技有限公司,Shanghai Desano (Binhai Road),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai Rendu Biotechnology Co., Ltd.（科创板招股书）",,annotator A
+G1-0037,上海之江生物科技股份有限公司,Shanghai Desano (Binhai Road),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai ZJ Bio-Tech Co., Ltd.（科创板招股书）",,annotator A
+G1-0038,上海洁安实业有限公司,Shanghai Desano (Binhai Road),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0039,浙江宇安医疗科技有限公司,Zhejiang East-Asia Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0040,浙江京环医疗用品有限公司,Zhejiang East-Asia Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0041,浙江美伊服饰科技有限公司,Zhejiang East-Asia Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0042,浙江西臣医疗科技有限公司,Zhejiang East-Asia Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0043,深圳市嵘丰科技有限公司,Sinopharm Zhijun (Shenzhen) Pharm Co. Ltd,B2_geo_token,地名阻塞=深圳,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0044,深圳华盛昌机械实业有限公司,Sinopharm Zhijun (Shenzhen) Pharm Co. Ltd,B2_geo_token,地名阻塞=深圳,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shenzhen Everbest Machinery Industry Co., Ltd.（深交所公告）",,annotator A
+G1-0045,深圳市正康科技有限公司,Sinopharm Zhijun (Shenzhen) Pharm Co. Ltd,B2_geo_token,地名阻塞=深圳,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0046,深圳市迈泰生物医疗有限公司,Sinopharm Zhijun (Shenzhen) Pharm Co. Ltd,B2_geo_token,地名阻塞=深圳,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0047,桂林市德诚医疗器械有限公司,Guilin Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=桂林,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0048,桂林优利特医疗电子有限公司,Guilin Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=桂林,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Guilin Urit Medical Electronic Co., Ltd.（官网）",,annotator A
+G1-0049,桂林市啄木鸟医疗器械有限公司,Guilin Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=桂林,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Guilin Woodpecker Medical Instrument Co., Ltd.（官网）",,annotator A
+G1-0050,石家庄市圣彤医药用品厂,"Shijiazhuang Lonzeal Pharmaceuticals Co., Ltd.",B2_geo_token,地名阻塞=石家庄,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0051,石家庄市康安医疗器械有限公司,"Shijiazhuang Lonzeal Pharmaceuticals Co., Ltd.",B2_geo_token,地名阻塞=石家庄,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0052,上海天照实业有限公司,Shanghai Desano BioPharm (Zhangheng),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0053,上海仁度生物科技有限公司,Shanghai Desano BioPharm (Zhangheng),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai Rendu Biotechnology Co., Ltd.（科创板招股书）",,annotator A
+G1-0054,上海捷诺生物科技有限公司,Shanghai Desano BioPharm (Zhangheng),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai GeneoDx Biotech Co., Ltd.（官网）",,annotator A
+G1-0055,杜恩医疗器械（上海）有限公司,Shanghai Desano BioPharm (Zhangheng),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0056,常州市莱洁卫生材料有限公司,Changzhou Yabang-QH Pharmachem Co Ltd,B2_geo_token,地名阻塞=常州,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0057,桂林优利特医疗电子有限公司,"Guilin Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=桂林,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Guilin Urit Medical Electronic Co., Ltd.（官网）",,annotator A
+G1-0058,桂林市德诚医疗器械有限公司,"Guilin Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=桂林,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0059,桂林市啄木鸟医疗器械有限公司,"Guilin Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=桂林,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Guilin Woodpecker Medical Instrument Co., Ltd.（官网）",,annotator A
+G1-0060,北京秋满实科贸中心,"Beijing Wantai Biological Pharmacy Enterprise Co., Ltd (English version_for history purposes only)",B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0061,北京万生人和科技有限公司,"Beijing Wantai Biological Pharmacy Enterprise Co., Ltd (English version_for history purposes only)",B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0062,北京赢冠口腔医疗科技股份有限公司,"Beijing Wantai Biological Pharmacy Enterprise Co., Ltd (English version_for history purposes only)",B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0063,北京铜牛进出口有限公司,"Beijing Wantai Biological Pharmacy Enterprise Co., Ltd (English version_for history purposes only)",B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0064,北京秋满实科贸中心,Beijing Holley-Cotec Pharmaceuticals Co Ltd,B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0065,北京邦维高科特种纺织品有限责任公司,Beijing Holley-Cotec Pharmaceuticals Co Ltd,B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0066,北京易世恒电子技术有限责任公司,Beijing Holley-Cotec Pharmaceuticals Co Ltd,B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0067,安卓（北京）卫生材料有限公司,Beijing Holley-Cotec Pharmaceuticals Co Ltd,B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0068,上海铃兰卫生用品有限公司,Shanghai Desano Chemical Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0069,上海伯杰医疗科技有限公司,Shanghai Desano Chemical Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai BioGerm Medical Biotechnology Co., Ltd.（新冠试剂注册资料）",,annotator A
+G1-0070,银京医疗科技（上海）股份有限公司,Shanghai Desano Chemical Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0071,上海宏隆医疗用品设备有限公司,Shanghai Desano Chemical Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0072,安徽省小山卫生材料有限公司,Anhui Biochem Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=安徽,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0073,安徽爱维迈德医疗用品有限公司,Anhui Biochem Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=安徽,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0074,安徽鸿润（集团）股份有限公司,Anhui Biochem Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=安徽,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0075,安徽嘉海服饰有限公司,Anhui Biochem Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=安徽,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0076,上海伯杰医疗科技有限公司,Shanghai Desano (Corp),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai BioGerm Medical Biotechnology Co., Ltd.（新冠试剂注册资料）",,annotator A
+G1-0077,美迪康医用材料（上海）有限公司,Shanghai Desano (Corp),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0078,银京医疗科技（上海）股份有限公司,Shanghai Desano (Corp),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0079,玉川卫生用品（上海）有限公司,Shanghai Desano (Corp),B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0080,迪安派登洋服（杭州）有限公司,Changzhou Yabang-QH Pharmachem Co Ltd,B2_geo_token,地名阻塞=杭州,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0081,杭州立山皮件有限公司,Changzhou Yabang-QH Pharmachem Co Ltd,B2_geo_token,地名阻塞=杭州,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0082,杭州豪悦护理用品股份有限公司,Changzhou Yabang-QH Pharmachem Co Ltd,B2_geo_token,地名阻塞=杭州,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Hangzhou Haoyue Personal Care Co., Ltd.（上交所公告）",,annotator A
+G1-0083,杭州惠康医疗器械有限公司,Changzhou Yabang-QH Pharmachem Co Ltd,B2_geo_token,地名阻塞=杭州,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0084,腾科宝迪(厦门)生物科技有限公司,Xiamen Innovax Biotech Co. Ltd.,B2_geo_token,地名阻塞=厦门,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0085,厦门市凌拓通信科技有限公司,Xiamen Innovax Biotech Co. Ltd.,B2_geo_token,地名阻塞=厦门,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0086,厦门蓝星企业有限公司,Xiamen Innovax Biotech Co. Ltd.,B2_geo_token,地名阻塞=厦门,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0087,安邦（厦门）生物科技有限公司,Xiamen Innovax Biotech Co. Ltd.,B2_geo_token,地名阻塞=厦门,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Anbang (Xiamen) Biotechnology Co., Ltd.（与C列 ABON Biopharm (Hangzhou) 艾博生物医药（杭州）不是同一法人）",,annotator A
+G1-0088,迪安派登洋服（杭州）有限公司,"ABON Biopharm (Hangzhou) CO.,LTD",B2_geo_token,地名阻塞=杭州,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0089,杭州豪悦护理用品股份有限公司,"ABON Biopharm (Hangzhou) CO.,LTD",B2_geo_token,地名阻塞=杭州,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Hangzhou Haoyue Personal Care Co., Ltd.（上交所公告）",,annotator A
+G1-0090,杭州山友医疗器械有限公司,"ABON Biopharm (Hangzhou) CO.,LTD",B2_geo_token,地名阻塞=杭州,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0091,杭州润恒医疗器械有限公司,"ABON Biopharm (Hangzhou) CO.,LTD",B2_geo_token,地名阻塞=杭州,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0092,浙江乐芙技术纺织品有限公司,Zhejiang Huahai Pharmaceutical Co. Ltd.,B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0093,浙江巴泰医疗科技有限公司,Zhejiang Huahai Pharmaceutical Co. Ltd.,B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0094,浙江健拓医疗仪器科技有限公司,Zhejiang Huahai Pharmaceutical Co. Ltd.,B2_geo_token,地名阻塞=浙江,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0096,长春际华三五零四实业有限公司,"Changchun Institute of Biological Products Co., Ltd",B2_geo_token,地名阻塞=长春,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0097,长春圣威雅特服饰有限公司,"Changchun Institute of Biological Products Co., Ltd",B2_geo_token,地名阻塞=长春,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0098,长春市罡恒电子有限责任公司,"Changchun Institute of Biological Products Co., Ltd",B2_geo_token,地名阻塞=长春,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0099,长春市奥朗特生化药械科研基地有限公司,"Changchun Institute of Biological Products Co., Ltd",B2_geo_token,地名阻塞=长春,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0100,重庆烯珀医疗器械有限公司,Chongqing Kangle Pharmaceutical Co. Ltd.,B2_geo_token,地名阻塞=重庆,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0102,重庆上坤医疗器械有限公司,Chongqing Kangle Pharmaceutical Co. Ltd.,B2_geo_token,地名阻塞=重庆,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0103,重庆莱福医疗科技有限公司,Chongqing Kangle Pharmaceutical Co. Ltd.,B2_geo_token,地名阻塞=重庆,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0104,上海伯杰医疗科技有限公司,"Shanghai Desano Bio-Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai BioGerm Medical Biotechnology Co., Ltd.（新冠试剂注册资料）",,annotator A
+G1-0105,上海医疗器械股份有限公司,"Shanghai Desano Bio-Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai Medical Instrument Co., Ltd.（上交所公告）",,annotator A
+G1-0106,上海赞瑞实业有限公司,"Shanghai Desano Bio-Pharmaceutical Co., Ltd.",B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0109,江苏蓝韵凯泰医疗设备有限公司,Jiangsu Chengxin Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=江苏,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0110,江苏创铭医疗器械有限公司,Jiangsu Chengxin Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=江苏,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0111,江苏省永宁医疗器械有限公司,Jiangsu Chengxin Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=江苏,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0112,江苏荣业科技有限公司,Jiangsu Weiqida Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=江苏,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0113,江苏米沙瓦医疗用品有限公司,Jiangsu Weiqida Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=江苏,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0114,江苏奥普莱医疗用品有限公司,Jiangsu Weiqida Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=江苏,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0116,优盛医疗电子（上海）有限公司,Shanghai Dahua Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0117,杜恩医疗器械（上海）有限公司,Shanghai Dahua Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0118,上海宏隆医疗用品设备有限公司,Shanghai Dahua Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0119,明尼苏达矿业制造医用器材（上海）有限公司,Shanghai Dahua Pharmaceutical Co Ltd,B2_geo_token,地名阻塞=上海,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0120,北京倍舒特妇幼用品有限公司,"Beijing Institute of Biological Products Co., Ltd.",B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0122,中驭（北京）生物工程有限公司,"Beijing Institute of Biological Products Co., Ltd.",B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0123,北京航天长峰股份有限公司,"Beijing Institute of Biological Products Co., Ltd.",B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Beijing Aerospace Changfeng Co., Ltd.（上交所公告）",,annotator A
+G1-0124,深圳市东迪欣科技有限公司,Sinopharm Zhijun Shenzhen Pharm Co Ltd,B2_geo_token,地名阻塞=深圳,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0125,深圳市永盟智能信息系统有限公司,Sinopharm Zhijun Shenzhen Pharm Co Ltd,B2_geo_token,地名阻塞=深圳,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0126,深圳鸿益生物科技有限公司,Sinopharm Zhijun Shenzhen Pharm Co Ltd,B2_geo_token,地名阻塞=深圳,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0127,深圳市攀高电子有限公司,Sinopharm Zhijun Shenzhen Pharm Co Ltd,B2_geo_token,地名阻塞=深圳,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0128,北京航天长峰股份有限公司,Beijing Holley,B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Beijing Aerospace Changfeng Co., Ltd.（上交所公告）",,annotator A
+G1-0129,北京神鹿腾飞医疗科技有限公司,Beijing Holley,B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0130,北京卓诚惠生生物科技股份有限公司,Beijing Holley,B2_geo_token,地名阻塞=北京,英文申请人含对应地名,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0131,Hetero Labs (Hetero House),Hetero Labs Limited (Sanath Nagar - Corp),B3_one_factory_many_names,词根=hetero;ratio=45,词根=hetero;ratio=45,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Hetero Labs Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0133,Micro Labs (Chennai),Micro Labs (Race Course Road),B3_one_factory_many_names,词根=micro;ratio=46,词根=micro;ratio=46,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,uncertain,Micro Labs（同集团，但两处厂区是否为同一注册主体未能确认）,,annotator A
+G1-0134,Macleods (Church Rd-Corp),"Macleods (Mumbai, Regulatory)",B3_one_factory_many_names,词根=macleods;ratio=45,词根=macleods;ratio=45,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Macleods（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0135,Ipca (Athal),Ipca (Corp),B3_one_factory_many_names,词根=ipca;ratio=57,词根=ipca;ratio=57,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Ipca（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0136,Incepta (Bangladesh),Incepta (corp),B3_one_factory_many_names,词根=epta;ratio=42,词根=epta;ratio=42,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Incepta（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0137,"Mylan (Jubilee Hills, Hyderabad and Corp)",Mylan (Matoda),B3_one_factory_many_names,词根=mylan;ratio=40,词根=mylan;ratio=40,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Mylan（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0138,Strides Global (Singapore),"Strides Pharma (Batra Centre, Chennai)",B3_one_factory_many_names,词根=strides;ratio=50,词根=strides;ratio=50,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Strides Global（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0139,Cadila (Trasad Rd - PK Dept),Cadila (Trasad Rd) - OSD non-beta + Rifa,B3_one_factory_many_names,词根=cadila;ratio=62,词根=cadila;ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Cadila - OSD non-beta + Rifa（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0140,Shanghai Dahua (Changzheng Farm Road),Shanghai Desano (Binhai Road),B3_one_factory_many_names,词根=shanghai;ratio=61,词根=shanghai;ratio=61,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Shanghai Dahua（与C列为不同公司）,,annotator A
+G1-0141,Hetero Labs (Unit 5 Polepally),Hetero Labs (Unit III Jeedimetla - FPP),B3_one_factory_many_names,词根=hetero;ratio=57,词根=hetero;ratio=57,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Hetero Labs（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0142,Shanghai Dahua (Changzheng Farm Road),Shanghai Desano (Corp),B3_one_factory_many_names,词根=shanghai;ratio=48,词根=shanghai;ratio=48,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Shanghai Dahua（与C列为不同公司）,,annotator A
+G1-0143,Strides Global (Singapore),Strides Pharma (Corp - Bilekahali),B3_one_factory_many_names,词根=strides;ratio=57,词根=strides;ratio=57,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Strides Global（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0144,MSN Laboratories  (Sanath Nagar),MSN Labs (Sanath Nagar),B3_one_factory_many_names,词根=msn;ratio=84,词根=msn;ratio=84,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,MSN Laboratories（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0145,Mylan (Matoda),Mylan Laboratories Limited (Medak),B3_one_factory_many_names,词根=mylan;ratio=61,词根=mylan;ratio=61,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Mylan Laboratories Limited（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0146,Shanghai Desano (Corp),Shanghai Desano BioPharm (Zhangheng),B3_one_factory_many_names,词根=shanghai;ratio=61,词根=shanghai;ratio=61,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Shanghai Desano BioPharm（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0147,"Strides Pharma (Batra Centre, Chennai)",Strides Pharma (Corp - Bilekahali),B3_one_factory_many_names,词根=strides;ratio=66,词根=strides;ratio=66,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Strides Pharma（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0148,Hetero Labs (Unit 5 Polepally),Hetero Labs Limited (Sanath Nagar - Corp),B3_one_factory_many_names,词根=hetero;ratio=61,词根=hetero;ratio=61,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Hetero Labs Limited（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0149,Hetero Labs (Hetero House),Hetero Labs (Unit III Jeedimetla - FPP),B3_one_factory_many_names,词根=hetero;ratio=50,词根=hetero;ratio=50,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Hetero Labs（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0150,Hetero Labs (Hetero House),Hetero Labs (Unit 5 Polepally),B3_one_factory_many_names,词根=hetero;ratio=46,词根=hetero;ratio=46,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Hetero Labs（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0151,Shanghai Desano (Binhai Road),Shanghai Desano BioPharm (Zhangheng),B3_one_factory_many_names,词根=shanghai;ratio=65,词根=shanghai;ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Shanghai Desano BioPharm（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0153,Hetero Labs (Hetero House),Hetero Labs (Sanath Nagar - Corp),B3_one_factory_many_names,词根=hetero;ratio=45,词根=hetero;ratio=45,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Hetero Labs（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0154,HLL Lifecare,HLL Lifecare Limited (Unipil block),B3_one_factory_many_names,词根=hll;ratio=64,词根=hll;ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,HLL Lifecare Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0155,Shanghai Dahua (Changzheng Farm Road),Shanghai Desano BioPharm (Zhangheng),B3_one_factory_many_names,词根=shanghai;ratio=43,词根=shanghai;ratio=43,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Shanghai Dahua（与C列为不同公司）,,annotator A
+G1-0156,"Mylan (Jubilee Hills, Hyderabad and Corp)",Mylan Laboratories Limited (Medak),B3_one_factory_many_names,词根=mylan;ratio=45,词根=mylan;ratio=45,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Mylan Laboratories Limited（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0157,Hetero Labs (Unit III Jeedimetla - FPP),Hetero Labs Limited (Sanath Nagar - Corp),B3_one_factory_many_names,词根=hetero;ratio=47,词根=hetero;ratio=47,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Hetero Labs Limited（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0158,AstraZeneca AB,AstraZeneca Pty Ltd (Australia),B3_one_factory_many_names,词根=astrazeneca;ratio=56,词根=astrazeneca;ratio=56,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,AstraZeneca Pty Ltd（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0159,Hetero Labs (Sanath Nagar - Corp),Hetero Labs (Unit III Jeedimetla - FPP),B3_one_factory_many_names,词根=hetero;ratio=47,词根=hetero;ratio=47,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Hetero Labs（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0160,Shanghai Desano (Binhai Road),Shanghai Desano (Corp),B3_one_factory_many_names,词根=shanghai;ratio=71,词根=shanghai;ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Shanghai Desano（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0161,Hetero Labs (Sanath Nagar - Corp),Hetero Labs (Unit 5 Polepally),B3_one_factory_many_names,词根=hetero;ratio=61,词根=hetero;ratio=61,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Hetero Labs（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0162,Roche Registration GmbH,Roche Registration GmbH (Emil-Barell-Strasse),B4_cross_list_near_duplicate,token_sort_ratio=70,token_sort_ratio=70,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Roche Registration GmbH（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0164,Desano Pharmaceuticals Private Limited,Rakshit Drugs Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Desano Pharmaceuticals Private Limited（与C列为不同公司）,,annotator A
+G1-0165,"Dong-A ST Co., Ltd.",Dong-A ST (Corp),B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,"Dong-A ST Co., Ltd（同一法人主体，C列为厂区/别名写法）",,annotator A
+G1-0166,Lupin Ltd,Lupin (Corp),B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Lupin Ltd（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0167,Bayer Oy,Bayer plc,B4_cross_list_near_duplicate,token_sort_ratio=71,token_sort_ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Bayer plc（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0168,Macarthys Laboratories Limited,The ACME Laboratories Ltd,B4_cross_list_near_duplicate,token_sort_ratio=70,token_sort_ratio=70,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Macarthys Laboratories Limited（与C列为不同公司）,,annotator A
+G1-0169,Emcure Pharmaceuticals Limited,Emcure Pharmaceuticals Limited,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Emcure Pharmaceuticals Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0170,Svizera Europe BV,Pfizer Europe MA EEIG,B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Svizera Europe BV（与C列为不同公司）,,annotator A
+G1-0171,Orchid Biomedical Systems – A Division of Tulip Diagnostics (P) Ltd,Zephyr Biomedicals – A Division of Tulip Diagnostics (P) Ltd.,B4_cross_list_near_duplicate,token_sort_ratio=79,token_sort_ratio=79,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Orchid Biomedical Systems – A Division of Tulip Diagnostics Ltd（与C列为不同公司）,,annotator A
+G1-0172,Rusan Pharma Ltd.,PT Sanbe Farma (Corp),B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Rusan Pharma Ltd（与C列为不同公司）,,annotator A
+G1-0173,Svizera Europe (Almere),Alexion Europe SAS,B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Svizera Europe（与C列为不同公司）,,annotator A
+G1-0175,Sanofi Vaccines Canada Ltd.,Sanofi Vaccines US Inc.,B4_cross_list_near_duplicate,token_sort_ratio=75,token_sort_ratio=75,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Sanofi Vaccines Canada Ltd（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0176,Olon S.p.A.,"Dong-A ST Co., Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Olon S.p.A（与C列为不同公司）,,annotator A
+G1-0177,ViiV Healthcare UK Limited,Piramal Healthcare UK Ltd,B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,ViiV Healthcare UK Limited（与C列为不同公司）,,annotator A
+G1-0178,"Guilin Pharmaceutical Co., Ltd.",Guilin Pharmaceutical Co Ltd,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,"Guilin Pharmaceutical Co., Ltd（同一法人主体，C列为厂区/别名写法）",,annotator A
+G1-0179,ACI HealthCare Limited,Arkray Healthcare Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,ACI HealthCare Limited（与C列为不同公司）,,annotator A
+G1-0181,HLL Lifecare Limited,HLL Lifecare,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,HLL Lifecare Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0182,Mylan Laboratories Ltd.,Milan Laboratories (India) Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=74,token_sort_ratio=74,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Mylan Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0183,Mylan Laboratories Ltd.,Senador Laboratories Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Mylan Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0184,Laurus Labs Limited,Laurus Labs (Corp),B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Laurus Labs Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0185,S Kant Healthcare Ltd.,ACI HealthCare Limited,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,S Kant Healthcare Ltd（与C列为不同公司）,,annotator A
+G1-0187,Optimus Drugs Private Limited,Medopharm Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Optimus Drugs Private Limited（与C列为不同公司）,,annotator A
+G1-0188,Dr Reddy's Laboratories Ltd,The ACME Laboratories Ltd,B4_cross_list_near_duplicate,token_sort_ratio=68,token_sort_ratio=68,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Dr Reddy's Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0189,Shanghai Desano Chemical Pharmaceutical Co Ltd,Shanghai Desano (Binhai Road),B4_cross_list_near_duplicate,token_sort_ratio=71,token_sort_ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Shanghai Desano Chemical Pharmaceutical Co Ltd（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0190,Zhejiang East-Asia Pharmaceutical Co Ltd,"Zhejiang Xianju Pharmaceutical Co., Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Zhejiang East-Asia Pharmaceutical Co Ltd（与C列为不同公司）,,annotator A
+G1-0191,Novartis Pharma AG,Anuh Pharma Ltd.,B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Novartis Pharma AG（与C列为不同公司）,,annotator A
+G1-0192,Canton Laboratories Pvt Ltd,bioLytical Laboratories Inc.,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Canton Laboratories Pvt Ltd（与C列为不同公司）,,annotator A
+G1-0193,ACON Biotech (Hangzhou) Co Ltd,Hisun Pharmaceutical (Huangzhou),B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,ACON Biotech Co Ltd（与C列为不同公司）,,annotator A
+G1-0194,Senador Laboratories Private Limited,Mylan Laboratories Limited (Medak),B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Senador Laboratories Private Limited（与C列为不同公司）,,annotator A
+G1-0195,Mylan Laboratories Ltd.,The ACME Laboratories Ltd,B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Mylan Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0196,Haffkine Bio Pharmaceutical Corporation Ltd,Bioneer Corporation,B4_cross_list_near_duplicate,token_sort_ratio=74,token_sort_ratio=74,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Haffkine Bio Pharmaceutical Corporation Ltd（与C列为不同公司）,,annotator A
+G1-0198,International Partnership for Microbicides Belgium (IPM Belgium) AISBL,International Partnership for Microbicides Belgium (IPM Belgium) AISBL,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,International Partnership for Microbicides Belgium AISBL（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0199,"Dong-A ST Co., Ltd.","Dong-A ST Co., Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,"Dong-A ST Co., Ltd（同一法人主体，C列为厂区/别名写法）",,annotator A
+G1-0200,Desano Pharmaceuticals Private Limited,Desano Pharmaceuticals Private Limited (Corp),B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Desano Pharmaceuticals Private Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0201,Ipca Laboratories Ltd,The ACME Laboratories Ltd,B4_cross_list_near_duplicate,token_sort_ratio=74,token_sort_ratio=74,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Ipca Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0202,Sanofi Vaccines US Inc.,Seqirus Vaccines Limited,B4_cross_list_near_duplicate,token_sort_ratio=76,token_sort_ratio=76,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Sanofi Vaccines US Inc（与C列为不同公司）,,annotator A
+G1-0204,"Guilin Pharmaceutical Co., Ltd.","Guilin Pharmaceutical Co., Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,"Guilin Pharmaceutical Co., Ltd（同一法人主体，C列为厂区/别名写法）",,annotator A
+G1-0205,GL Pharma GmbH,Anuh Pharma Ltd.,B4_cross_list_near_duplicate,token_sort_ratio=64,token_sort_ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,GL Pharma GmbH（与C列为不同公司）,,annotator A
+G1-0206,Svizera Europe (Almere),Pfizer Europe MA EEIG,B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Svizera Europe（与C列为不同公司）,,annotator A
+G1-0207,Divi’s Laboratories Limited,Canton Laboratories Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Divi’s Laboratories Limited（与C列为不同公司）,,annotator A
+G1-0208,Steril-Gene Life Sciences (P) Ltd,Steril-Gene Life Sciences - Corp,B4_cross_list_near_duplicate,token_sort_ratio=96,token_sort_ratio=96,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Steril-Gene Life Sciences - Corp（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0210,Medopharm Private Limited,M/s. Apitoria Pharma Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=64,token_sort_ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Medopharm Private Limited（与C列为不同公司）,,annotator A
+G1-0211,Shin Poong Pharmaceutical Co Ltd,Sun Pharmaceutical Industries (Paonta Sahib),B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Shin Poong Pharmaceutical Co Ltd（与C列为不同公司）,,annotator A
+G1-0212,ViiV Healthcare Pty Ltd,ViiV Healthcare BV (Netherlands),B4_cross_list_near_duplicate,token_sort_ratio=69,token_sort_ratio=69,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,ViiV Healthcare Pty Ltd（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0213,Naari BV (Netherlands),ViiV Healthcare BV (Netherlands),B4_cross_list_near_duplicate,token_sort_ratio=72,token_sort_ratio=72,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Naari BV（与C列为不同公司）,,annotator A
+G1-0214,Everest Life Sciences LLC,Steril-Gene Life Sciences - Corp,B4_cross_list_near_duplicate,token_sort_ratio=64,token_sort_ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Everest Life Sciences LLC（与C列为不同公司）,,annotator A
+G1-0216,MSN Laboratories  (Sanath Nagar),Mylan Laboratories Limited (Medak),B4_cross_list_near_duplicate,token_sort_ratio=68,token_sort_ratio=68,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,MSN Laboratories（与C列为不同公司）,,annotator A
+G1-0217,MSN Labs (Sanath Nagar),Hetero Labs (Sanath Nagar - Corp),B4_cross_list_near_duplicate,token_sort_ratio=76,token_sort_ratio=76,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,MSN Labs（与C列为不同公司）,,annotator A
+G1-0218,Dr Reddy's Laboratories Ltd,Ipca Laboratories Ltd,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Dr Reddy's Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0219,Anuh Pharma Ltd.,Aurobindo Pharma Ltd,B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Anuh Pharma Ltd（与C列为不同公司）,,annotator A
+G1-0220,Sanofi Healthcare India Private Limited,S Kant Healthcare Ltd (Corp),B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Sanofi Healthcare India Private Limited（与C列为不同公司）,,annotator A
+G1-0221,Hetero Labs Limited (Sanath Nagar - Corp),Hetero Labs (Unit 5 Polepally),B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Hetero Labs Limited（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0222,Milan Laboratories (India) Pvt Ltd,Divi’s Laboratories Limited,B4_cross_list_near_duplicate,token_sort_ratio=68,token_sort_ratio=68,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Milan Laboratories Pvt Ltd（与C列为不同公司）,,annotator A
+G1-0223,Laboratorios Liconsa S.A.,The ACME Laboratories Ltd,B4_cross_list_near_duplicate,token_sort_ratio=64,token_sort_ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Laboratorios Liconsa S.A（与C列为不同公司）,,annotator A
+G1-0224,Strides Pharma Science Limited,Strides Pharma Global PTE Limited,B4_cross_list_near_duplicate,token_sort_ratio=68,token_sort_ratio=68,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Strides Pharma Global PTE Limited（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0225,GL Pharma GmbH,Venus Pharma GmbH,B4_cross_list_near_duplicate,token_sort_ratio=71,token_sort_ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,GL Pharma GmbH（与C列为不同公司）,,annotator A
+G1-0227,Laboratorios Liconsa SA,Senador Laboratories Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=68,token_sort_ratio=68,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Laboratorios Liconsa SA（与C列为不同公司）,,annotator A
+G1-0228,"Zhejiang Jiuzhou Pharmaceutical Co, Ltd",Zhejiang Huahai Pharmaceutical Co. Ltd.,B4_cross_list_near_duplicate,token_sort_ratio=71,token_sort_ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Zhejiang Jiuzhou Pharmaceutical Co, Ltd（与C列为不同公司）",,annotator A
+G1-0229,Laboratorios Liconsa S.A.,Laboratorios León Farma SA,B4_cross_list_near_duplicate,token_sort_ratio=82,token_sort_ratio=82,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Laboratorios Liconsa S.A（与C列为不同公司）,,annotator A
+G1-0230,Haffkine Bio Pharmaceutical Corporation Ltd,Sedia Biosciences Corporation,B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Haffkine Bio Pharmaceutical Corporation Ltd（与C列为不同公司）,,annotator A
+G1-0231,MSN Labs (Sanath Nagar),MSN Laboratories  (Sanath Nagar),B4_cross_list_near_duplicate,token_sort_ratio=84,token_sort_ratio=84,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,MSN Laboratories（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0233,Zhejiang Huahai Pharmaceutical Co. Ltd.,"Zhejiang Jiuzhou Pharmaceutical Co, Ltd",B4_cross_list_near_duplicate,token_sort_ratio=71,token_sort_ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Zhejiang Huahai Pharmaceutical Co. Ltd（与C列为不同公司）,,annotator A
+G1-0234,Zhejiang Langhua Pharmaceutical Co Ltd,"Zhejiang Jiuzhou Pharmaceutical Co, Ltd",B4_cross_list_near_duplicate,token_sort_ratio=69,token_sort_ratio=69,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Zhejiang Langhua Pharmaceutical Co Ltd（与C列为不同公司）,,annotator A
+G1-0235,Merck Europe B.V.,Merck Europe (Amsterdam),B4_cross_list_near_duplicate,token_sort_ratio=68,token_sort_ratio=68,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Merck Europe B.V（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0236,Styrax Life Sciences Pvt Ltd,Steril-Gene Life Sciences - Corp,B4_cross_list_near_duplicate,token_sort_ratio=69,token_sort_ratio=69,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Styrax Life Sciences Pvt Ltd（与C列为不同公司）,,annotator A
+G1-0237,"Chembio Diagnostic Systems, Inc.","RPC Diagnostic Systems, Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=75,token_sort_ratio=75,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Chembio Diagnostic Systems, Inc（与C列为不同公司）",,annotator A
+G1-0239,Guilin Pharmaceutical Co Ltd,"Guilin Pharmaceutical Co., Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,"Guilin Pharmaceutical Co., Ltd（同一法人主体，C列为厂区/别名写法）",,annotator A
+G1-0240,Dr Reddy's Laboratories Ltd,Milan Laboratories (India) Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Dr Reddy's Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0241,ACON Biotech (Hangzhou) Co Ltd,"Guangzhou Wondfo Biotech Co., Ltd",B4_cross_list_near_duplicate,token_sort_ratio=64,token_sort_ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,ACON Biotech Co Ltd（与C列为不同公司）,,annotator A
+G1-0242,The ACME Laboratories Ltd,Mylan Laboratories Limited (Medak),B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,The ACME Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0243,Ipca Laboratories Ltd,Laboratorios Liconsa S.A.,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Ipca Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0245,PharmEvo (Pvt) Ltd.,Styrax Pharma Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,PharmEvo Ltd（与C列为不同公司）,,annotator A
+G1-0246,Steril-Gene Life Sciences (P) Ltd,Arene Life Sciences Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=70,token_sort_ratio=70,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Steril-Gene Life Sciences Ltd（与C列为不同公司）,,annotator A
+G1-0247,Macarthys Laboratories Limited,Canton Laboratories Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Macarthys Laboratories Limited（与C列为不同公司）,,annotator A
+G1-0248,Zhejiang Langhua Pharmaceutical Co Ltd,Zhejiang East-Asia Pharmaceutical Co Ltd,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Zhejiang Langhua Pharmaceutical Co Ltd（与C列为不同公司）,,annotator A
+G1-0249,Jenapharm GmbH & Co. KG,Venus Pharma GmbH,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Jenapharm GmbH & Co. KG（与C列为不同公司）,,annotator A
+G1-0251,Milan Laboratories (India) Pvt Ltd,bioLytical Laboratories Inc.,B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Milan Laboratories Pvt Ltd（与C列为不同公司）,,annotator A
+G1-0252,Renata PLC,Renata PLC (Plot # 1),B4_cross_list_near_duplicate,token_sort_ratio=74,token_sort_ratio=74,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Renata PLC（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0253,Shanghai Desano BioPharm (Zhangheng),Shanghai Desano (Binhai Road),B4_cross_list_near_duplicate,token_sort_ratio=66,token_sort_ratio=66,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Shanghai Desano BioPharm（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0254,Janssen-Cilag International NV,Janssen Cilag International (Beerse),B4_cross_list_near_duplicate,token_sort_ratio=84,token_sort_ratio=84,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Janssen-Cilag International NV（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0255,NV Organon,NV Organon,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,NV Organon（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0256,Styrax Life Sciences Pvt Ltd,Zydus Lifesciences Limited,B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Styrax Life Sciences Pvt Ltd（与C列为不同公司）,,annotator A
+G1-0257,Bayer Oy,Bayer S.A.,B4_cross_list_near_duplicate,token_sort_ratio=71,token_sort_ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Bayer S.A（同一集团，但厂区/注册主体不同）,,annotator A
+G1-0258,Dr Reddy's Laboratories Ltd,Divi’s Laboratories Limited,B4_cross_list_near_duplicate,token_sort_ratio=76,token_sort_ratio=76,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Dr Reddy's Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0259,Piramal Healthcare UK Ltd,S Kant Healthcare Ltd (Corp),B4_cross_list_near_duplicate,token_sort_ratio=68,token_sort_ratio=68,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Piramal Healthcare UK Ltd（与C列为不同公司）,,annotator A
+G1-0260,Medopharm Private Limited,Optimus Drugs Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Medopharm Private Limited（与C列为不同公司）,,annotator A
+G1-0262,Guilin Pharmaceutical Co Ltd,Guilin Pharmaceutical Co Ltd,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Guilin Pharmaceutical Co Ltd（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0263,RV Lifesciences Limited,Styrax Life Sciences Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=72,token_sort_ratio=72,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,RV Lifesciences Limited（与C列为不同公司）,,annotator A
+G1-0264,"EuBiologics Co., Ltd.","Hologic, Inc.",B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"EuBiologics Co., Ltd（与C列为不同公司）",,annotator A
+G1-0265,Zhejiang Langhua Pharmaceutical Co Ltd,Zhejiang Huahai Pharmaceutical Co. Ltd.,B4_cross_list_near_duplicate,token_sort_ratio=77,token_sort_ratio=77,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Zhejiang Langhua Pharmaceutical Co Ltd（与C列为不同公司）,,annotator A
+G1-0266,Solara Active Pharma Sciences Limited,Styrax Life Sciences Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=64,token_sort_ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Solara Active Pharma Sciences Limited（与C列为不同公司）,,annotator A
+G1-0268,Milan Laboratories (India) Pvt Ltd,Laboratorios Liconsa S.A.,B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Milan Laboratories Pvt Ltd（与C列为不同公司）,,annotator A
+G1-0269,The ACME Laboratories Ltd,"Labesfal, Laboratorios Almiro SA",B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,The ACME Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0270,Ferring International Center SA,Janssen Cilag International (Beerse),B4_cross_list_near_duplicate,token_sort_ratio=68,token_sort_ratio=68,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Ferring International Center SA（与C列为不同公司）,,annotator A
+G1-0271,Macarthys Laboratories Limited,Divi’s Laboratories Limited,B4_cross_list_near_duplicate,token_sort_ratio=68,token_sort_ratio=68,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Macarthys Laboratories Limited（与C列为不同公司）,,annotator A
+G1-0272,Rusan Pharma Ltd.,PT Sanbe Farma,B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Rusan Pharma Ltd（与C列为不同公司）,,annotator A
+G1-0274,Rakshit Drugs Private Limited,Optimus Drugs Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Rakshit Drugs Private Limited（与C列为不同公司）,,annotator A
+G1-0275,Zhejiang Huahai Pharmaceutical Co. Ltd.,"Zhejiang Xianju Pharmaceutical Co., Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Zhejiang Huahai Pharmaceutical Co. Ltd（与C列为不同公司）,,annotator A
+G1-0276,"Shanghai Desano Bio-Pharmaceutical Co., Ltd.","Shanghai Desano Chemical Pharmaceutical Co., Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=79,token_sort_ratio=79,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai Desano Chemical Pharmaceutical Co., Ltd（同一集团，但厂区/注册主体不同）",,annotator A
+G1-0277,Olon S.p.A.,Dong-A ST (Corp),B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Olon S.p.A（与C列为不同公司）,,annotator A
+G1-0278,Ajanta Pharma Ltd,Ajanta (Corp),B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Ajanta Pharma Ltd（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0280,Rusan Pharma Ltd.,UCB Pharma S.A.,B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Rusan Pharma Ltd（与C列为不同公司）,,annotator A
+G1-0281,Ipca Laboratories Ltd,Canton Laboratories Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=75,token_sort_ratio=75,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Ipca Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0282,MSN Laboratories Private Limited,Divi’s Laboratories Limited,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,MSN Laboratories Private Limited（与C列为不同公司）,,annotator A
+G1-0283,Unique Pharmaceutical Laboratories (Mumbai),Laboratorios Liconsa SA,B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Unique Pharmaceutical Laboratories（与C列为不同公司）,,annotator A
+G1-0284,"Abbott Diagnostics Medical Co., Ltd.",Abbott Diagnostics Korea Inc.,B4_cross_list_near_duplicate,token_sort_ratio=84,token_sort_ratio=84,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Abbott Diagnostics Medical Co., Ltd（同一集团，但厂区/注册主体不同）",,annotator A
+G1-0286,Alfasigma S.p.A.,Farmabios S.p.A,B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Alfasigma S.p.A（与C列为不同公司）,,annotator A
+G1-0287,Matrix Pharmacorp Private Limited,Medopharm Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=74,token_sort_ratio=74,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Matrix Pharmacorp Private Limited（与C列为不同公司）,,annotator A
+G1-0288,Micro Labs Limited,Micro Labs Limited,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Micro Labs Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0289,Dr Reddy's Laboratories Ltd,Laboratorios León Farma SA,B4_cross_list_near_duplicate,token_sort_ratio=69,token_sort_ratio=69,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Dr Reddy's Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0290,Laboratorios León Farma SA,MSN Laboratories  (Sanath Nagar),B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Laboratorios León Farma SA（与C列为不同公司）,,annotator A
+G1-0291,PT Sanbe Farma,Styrax Pharma Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,PT Sanbe Farma（与C列为不同公司）,,annotator A
+G1-0292,Zydus Lifesciences Limited,Steril-Gene Life Sciences (P) Ltd,B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Zydus Lifesciences Limited（与C列为不同公司）,,annotator A
+G1-0293,Hetero Labs Limited (Sanath Nagar - Corp),MSN Laboratories  (Sanath Nagar),B4_cross_list_near_duplicate,token_sort_ratio=64,token_sort_ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Hetero Labs Limited（与C列为不同公司）,,annotator A
+G1-0294,Mylan Laboratories Ltd.,Divi’s Laboratories Limited,B4_cross_list_near_duplicate,token_sort_ratio=70,token_sort_ratio=70,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Mylan Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0295,Divi’s Laboratories Limited,bioLytical Laboratories Inc.,B4_cross_list_near_duplicate,token_sort_ratio=71,token_sort_ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Divi’s Laboratories Limited（与C列为不同公司）,,annotator A
+G1-0297,Milan Laboratories (India) Pvt Ltd,Canton Laboratories Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=71,token_sort_ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Milan Laboratories Pvt Ltd（与C列为不同公司）,,annotator A
+G1-0298,Medopharm Private Limited,Premier Medical Corporation Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Medopharm Private Limited（与C列为不同公司）,,annotator A
+G1-0299,Macarthys Laboratories Limited,Unique Pharmaceutical Laboratories (Mumbai),B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Macarthys Laboratories Limited（与C列为不同公司）,,annotator A
+G1-0300,The ACME Laboratories Ltd,Ipca Laboratories Ltd,B4_cross_list_near_duplicate,token_sort_ratio=74,token_sort_ratio=74,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,The ACME Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0301,ViiV Healthcare BV,S Kant Healthcare Ltd (Corp),B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,ViiV Healthcare BV（与C列为不同公司）,,annotator A
+G1-0303,Zhejiang Huahai Pharmaceutical Co. Ltd.,Zhejiang Langhua Pharmaceutical Co Ltd,B4_cross_list_near_duplicate,token_sort_ratio=77,token_sort_ratio=77,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Zhejiang Huahai Pharmaceutical Co. Ltd（与C列为不同公司）,,annotator A
+G1-0304,Serum Institute of India Pvt. Ltd.,"Beijing Institute of Biological Products Co., Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Serum Institute of India Pvt. Ltd（与C列为不同公司）,,annotator A
+G1-0305,Medopharm Private Limited,Medopharm Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Medopharm Private Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0306,M/s. Apitoria Pharma Private Limited,Medopharm Private Limited,B4_cross_list_near_duplicate,token_sort_ratio=64,token_sort_ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,M/s. Apitoria Pharma Private Limited（与C列为不同公司）,,annotator A
+G1-0307,Universal Corporation Ltd,Universal (Kenya),B4_cross_list_near_duplicate,token_sort_ratio=69,token_sort_ratio=69,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Universal Corporation Ltd（与C列为不同公司）,,annotator A
+G1-0309,"Shanghai Desano Chemical Pharmaceutical Co., Ltd.",Shanghai Desano (Binhai Road),B4_cross_list_near_duplicate,token_sort_ratio=71,token_sort_ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,"Shanghai Desano Chemical Pharmaceutical Co., Ltd（同一法人主体，C列为厂区/别名写法）",,annotator A
+G1-0310,Svizera Europe (Almere),Merck Europe (Amsterdam),B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Svizera Europe（与C列为不同公司）,,annotator A
+G1-0311,Cadila Pharmaceuticals Ltd,Cipla (Corp),B4_cross_list_near_duplicate,token_sort_ratio=62,token_sort_ratio=62,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Cadila Pharmaceuticals Ltd（与C列为不同公司）,,annotator A
+G1-0312,Optimus Drugs Private Limited,Optimus Drugs Pvt Ltd,B4_cross_list_near_duplicate,token_sort_ratio=89,token_sort_ratio=89,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Optimus Drugs Private Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0313,"SK Bioscience Co., Ltd.",Zydus Lifesciences Limited,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"SK Bioscience Co., Ltd（与C列为不同公司）",,annotator A
+G1-0315,Aurobindo Pharma Ltd,GC Biopharma Corp.,B4_cross_list_near_duplicate,token_sort_ratio=64,token_sort_ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Aurobindo Pharma Ltd（与C列为不同公司）,,annotator A
+G1-0316,"Changchun Institute of Biological Products Co., Ltd","Chengdu Institute of Biological Products Co.,Ltd",B4_cross_list_near_duplicate,token_sort_ratio=93,token_sort_ratio=93,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Changchun Institute of Biological Products Co., Ltd（与C列为不同公司）",,annotator A
+G1-0317,MSN Laboratories Private Limited,Mylan Laboratories Limited (Medak),B4_cross_list_near_duplicate,token_sort_ratio=67,token_sort_ratio=67,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,MSN Laboratories Private Limited（与C列为不同公司）,,annotator A
+G1-0318,RV Lifesciences Limited,Steril-Gene Life Sciences - Corp,B4_cross_list_near_duplicate,token_sort_ratio=70,token_sort_ratio=70,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,RV Lifesciences Limited（与C列为不同公司）,,annotator A
+G1-0319,ViiV Healthcare UK Limited,S Kant Healthcare Ltd.,B4_cross_list_near_duplicate,token_sort_ratio=74,token_sort_ratio=74,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,ViiV Healthcare UK Limited（与C列为不同公司）,,annotator A
+G1-0321,Hetero Labs Ltd,Hetero Labs Limited (Sanath Nagar - Corp),B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Hetero Labs Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0322,Ipca Laboratories Ltd,Japan BCG Laboratory,B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Ipca Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0323,Pfizer Europe MA EEIG,Pfizer Europe MA EEIG,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Pfizer Europe MA EEIG（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0324,AJ Vaccines A/S,"Sinovac (Dalian) Vaccine Technology Co., Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,AJ Vaccines A/S（与C列为不同公司）,,annotator A
+G1-0325,Zydus Lifesciences Limited,"SK Bioscience Co., Ltd.",B4_cross_list_near_duplicate,token_sort_ratio=65,token_sort_ratio=65,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Zydus Lifesciences Limited（与C列为不同公司）,,annotator A
+G1-0327,Cipla Ltd,Cipla (Corp),B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Cipla Ltd（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0328,Ipca Laboratories Ltd,Divi’s Laboratories Limited,B4_cross_list_near_duplicate,token_sort_ratio=78,token_sort_ratio=78,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Ipca Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0329,PT Sanbe Farma,PT Sanbe Farma (Corp),B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,PT Sanbe Farma（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0330,Eisai Co Ltd,Eisai (Tokyo),B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Eisai Co Ltd（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0331,Ipca Laboratories Ltd,Ipca Laboratories Ltd,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Ipca Laboratories Ltd（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0332,Rusan Pharma Ltd.,Piramal Pharma Limited,B4_cross_list_near_duplicate,token_sort_ratio=69,token_sort_ratio=69,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Rusan Pharma Ltd（与C列为不同公司）,,annotator A
+G1-0333,The ACME Laboratories Ltd,Divi’s Laboratories Limited,B4_cross_list_near_duplicate,token_sort_ratio=70,token_sort_ratio=70,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,The ACME Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0334,Macleods Pharmaceuticals Ltd,Macleods (Church Rd-Corp),B4_cross_list_near_duplicate,token_sort_ratio=64,token_sort_ratio=64,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Macleods Pharmaceuticals Ltd（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0335,"Labesfal, Laboratorios Almiro SA",bioLytical Laboratories Inc.,B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Labesfal, Laboratorios Almiro SA（与C列为不同公司）",,annotator A
+G1-0336,Ipca Laboratories Ltd,bioLytical Laboratories Inc.,B4_cross_list_near_duplicate,token_sort_ratio=80,token_sort_ratio=80,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Ipca Laboratories Ltd（与C列为不同公司）,,annotator A
+G1-0338,Laboratorios Liconsa S.A.,"Laboratorio Reig Jofre, S.A.",B4_cross_list_near_duplicate,token_sort_ratio=69,token_sort_ratio=69,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Laboratorios Liconsa S.A（与C列为不同公司）,,annotator A
+G1-0339,Micro Labs Limited,Micro Labs (Chennai),B4_cross_list_near_duplicate,token_sort_ratio=71,token_sort_ratio=71,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Micro Labs Limited（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0340,"Dong-A ST Co., Ltd.",Olon S.p.A.,B4_cross_list_near_duplicate,token_sort_ratio=63,token_sort_ratio=63,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Dong-A ST Co., Ltd（与C列为不同公司）",,annotator A
+G1-0341,Gilead Sciences Ireland UC,Gilead Sciences Ireland UC,B4_cross_list_near_duplicate,token_sort_ratio=100,token_sort_ratio=100,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,same,Gilead Sciences Ireland UC（同一法人主体，C列为厂区/别名写法）,,annotator A
+G1-0342,义乌市百灵医疗器械有限公司,"Changchun Institute of Biological Products Co., Ltd",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0343,辽宁浩宏医疗科技股份有限公司,QIAGEN GmBH,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0344,深圳市普博科技有限公司,AS KALCEKS,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0345,仙桃市道琦塑业有限公司,Bayer Oy,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0346,浙江蓝天鹤舞控股有限公司,Biological E. Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0347,咸宁爱科医疗用品有限公司,BB- NCIPD EAD (Bul Bio-National Center of Infectious and Parasitic Diseases EAD),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0349,武汉市协卓卫生用品有限公司,Sanofi Vaccines US Inc.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0350,沈阳市北华医材有限公司,"Becton, Dickinson and Company",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0351,安徽爱维迈德医疗用品有限公司,DiaSorin S.p.A - UK Branch,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0352,天津市蓝航医疗科技有限公司,China Resources Zizhu Pharmaceutical Co Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0353,成都稳健利康医疗用品有限公司,Remington Pharmaceutical Industries (Pvt) Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0355,深圳市爱立康医疗股份有限公司,Divi’s Laboratories Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0356,东莞市振海电子科技有限公司,Strides Global (Singapore),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0357,宁波金鸟服饰有限公司,Tunggal Idaman Abdi  (PT),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0358,大连精准医疗器械有限公司,MSN Labs (Sanath Nagar),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0359,湖北金士达医用产品有限公司,ALKALOID AD Spokje,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0361,青岛通惠服装有限公司,BIAL-Portela & Ca. SA,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0362,北京万生人和科技有限公司,PT Sanbe Farma,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0363,卡宾服饰（中国）有限公司,Shanghai Dahua Pharmaceutical Co Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,Cabbeen Fashion Limited（港股 2030）,,annotator A
+G1-0364,东莞市兴洲电子科技有限公司,Sanofi Winthrop Industrie,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0365,世源科技（嘉兴）医疗电子有限公司,Pfizer AB,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0366,湖北优迪欧光电科技有限公司,Chongqing Kangle Pharmaceutical Co. Ltd.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0367,常熟一诺医疗用品有限公司,Bio-Manguinhos/Fiocruz,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0368,宜春市康冠致新医疗科技有限公司,Eisai Co Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0369,东莞市鑫泰仪器仪表有限公司,MSN Laboratories  (Sanath Nagar),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0370,湖南海贽医疗科技有限公司,Medopharm Private Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0371,青岛明药堂医疗股份有限公司,Roche Products Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0372,广西开蒙医疗科技有限公司,Unique Pharmaceutical Laboratories (Mumbai),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0373,际华三五三六实业有限公司,"Laboratorio Reig Jofre, S.A.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0375,民康医疗科技（天津）有限公司,Sanofi Healthcare India Private Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0376,江西长青医疗科技有限公司,"Shanghai Desano Chemical Pharmaceutical Co., Ltd.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0377,北京中北博健科贸有限公司林州分公司,Zhejiang Huahai Pharmaceutical Co. Ltd.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0378,金华市科达医疗器械有限公司,Celltrion(Corp),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0379,河南省珠峰医疗器械有限公司,Pharmacy and Poisons Board (Kenya),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0381,湖南韩电电子科技有限公司,Medopharm Private Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0382,东莞市海永医疗器械有限公司,Shin Poong (Gangnam-Gu),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0383,江西科伦医疗器械制造有限公司,"F. Hoffmann-La Roche and Co., Ltd",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0384,湖北康宁防护用品有限公司,Ipca Laboratories Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0385,武汉协卓卫生用品有限公司,Serum Institute of India Pvt. Ltd.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0387,山东云杰永盛防护用品科技有限公司,MedImmune,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0388,山西丹仁医疗器械有限公司,Emcure Pharmaceuticals Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0389,兴安盟万合医疗器械有限责任公司,Premier Medical Corporation Private Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0390,深圳市普博科技有限公司,Novartis Pharma AG,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0391,浙江科瑞医药科技有限公司,"Zhejiang Xianju Pharmaceutical Co., Ltd.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0393,重庆德川医疗器械有限公司,Merck Healthcare KGaA,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0394,北京博辉瑞进生物科技有限公司,Hisun Pharmaceutical (Nantong) Co Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0395,重庆鬼谷子医疗器械科技有限公司,Amsal Chem Pvt  Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0396,佑华制药（乐山）有限公司,Merck Europe (Amsterdam),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0397,昆明宝利康医疗卫生用品有限公司,"Guilin Pharmaceutical Co., Ltd.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0399,贵州天使医疗器材有限公司,"Chengdu Institute of Biological Products Co.,Ltd",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0400,南昌市富达医疗器械有限公司,ALKALOID AD Spokje,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0401,南昌市旭辉医疗器械有限公司,"Dong-A ST Co., Ltd.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0402,优盛医疗电子（上海）有限公司,Macleods Pharmaceuticals Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0403,贵州铜仁康丹颐医疗器械科技有限公司,"Hologic, Inc.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0405,天津朗康生物科技有限公司,Remington Pharmaceutical Industries (Pvt) Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0406,江西格兰斯医疗器械有限公司,Aurum Pharmaceuticals Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0407,新乡市天虹医疗器械有限公司,Ferring International Center SA,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0408,浙江明丰汽车用品股份有限公司,S Kant Healthcare Ltd.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0409,丹东大安防护制品有限公司,Shaoxing Jingxin Pharmaceutical Co Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0411,江西唯美医疗器械有限公司,Emcure Pharmaceuticals Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0412,江苏米沙瓦医疗用品有限公司,LEKHIM Joint Stock Company,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0413,柯顿（天津）电子医疗器械有限公司,Joint-Stock Company Halychpharm,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0414,江西祥瑞医疗器械有限公司,Sanofi Vaccines US Inc.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0415,浙江龙德医药有限公司,Zhejiang Huahai Pharmaceutical Co. Ltd.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0416,黑龙江省锟龙泽医药有限公司,Roche Registration GmbH,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0417,亿信(南宁)医疗器械有限公司,PharmEvo (Pvt) Ltd.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0418,润美纸业（福建）有限公司,Sanofi Vaccines US Inc.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0419,金绿源（中国）生物科技有限公司,Pfizer Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0420,东莞市兴洲电子科技有限公司,Hunan  KYF Pharmaceutical Co. Ltd.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0422,湖南康都制药有限公司,Bayer Oy,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0423,上海医疗器械股份有限公司,Japan BCG Laboratory,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai Medical Instrument Co., Ltd.（上交所公告）",,annotator A
+G1-0424,杭州卓脉医疗科技有限公司,HLL Lifecare Limited (Unipil block),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0425,绍兴欧米茄服装有限公司,Alfasigma S.p.A.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0426,湖南普瑞康医疗用品有限公司,Instituto Butantan,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0428,枝江奥美医疗用品有限公司,Liaoyuan Silver Eagle Pharmaceutical Co Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"ZhiJiang Allmed Medical Products Co., Ltd.（母公司奥美医疗 002950）",,annotator A
+G1-0429,广州市安身宝医疗器械有限公司,Sanofi-aventis groupe,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0430,泉州市盛达医用卫生材料有限公司,China Resources Zizhu (Corp and Manuf),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0431,广州市倍尔康医疗器械有限公司,Farmabios S.p.A,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0432,圣光医用制品股份有限公司,"Guilin Pharmaceutical Co., Ltd.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0434,浙江龙德医药有限公司,EIPICO,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0435,杭州好德利智能科技有限公司,"Shouguang Fukang Pharmaceutical Co., Ltd.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0436,安徽灰熊视创科技有限公司,Micro Labs Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0437,云南白药集团股份有限公司,Shanghai Desano (Binhai Road),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Yunnan Baiyao Group Co., Ltd.（深交所公告）",,annotator A
+G1-0438,青岛黑盾防护科技有限公司,Bayer Oy,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0440,河南健和实业有限公司,Arkray Healthcare Private Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0441,安徽天康医疗科技股份有限公司,Zuellig Pharma Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0442,山东烟台舒朗服装服饰有限公司,"Chembio Diagnostic Systems, Inc.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0443,石家庄市圣彤医药用品厂,Aurobindo Pharma Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0444,福建佩吉服装股份有限公司,KPC Pharmaceuticals Inc,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0446,山东奥尔康医疗器械有限公司,"Chembio Diagnostic Systems, Inc.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0447,南昌市朝阳医疗保健用品有限公司,Hisun Pharmaceutical (Huangzhou),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0448,小丰医疗科技（福建）有限公司,Medopharm Private Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0449,河南省升元医用卫材有限公司,AstraZeneca Pharmaceuticals LP.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0450,深中海医疗用品（深圳）有限公司,Cepheid AB,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0452,广西桂盛合中药制药有限公司,Strides Pharma (Corp - Bilekahali),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0453,庆阳市康盛医疗器械有限公司,Alfasigma S.p.A.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0454,江西3L医用制品集团股份有限公司,Sanofi Winthrop Industrie,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Jiangxi 3L Medical Products Group Co., Ltd.（官网）",,annotator A
+G1-0455,福建佩吉服装股份有限公司,Styrax Pharma Pvt Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0456,湖南千山医疗器械有限公司,Pfizer Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0458,重庆市宏冠医疗设备有限公司,Beijing Holley,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0459,特医科技（合肥）有限公司,Gilead Sciences Ireland UC,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0460,东莞市海永医疗器械有限公司,"Qidong Dongyue Pharmaceutical Co., Ltd.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0461,山东朱氏药业集团有限公司,Joint-Stock Company Halychpharm,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0462,湖北科力迪防护用品有限公司,Alexion Europe SAS,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0463,济南顺意康医疗器材厂,Biological E. Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0464,安徽灰熊视创科技有限公司,Steril-Gene Life Sciences (P) Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0465,河南卓诚医疗器械有限公司,Laboratorios León Farma SA,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0466,仙桃瑞鑫防护用品有限公司,Antibiotice SA,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0467,天津骏发森达卫生用品有限公司,Symed Labs Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0469,长沙邦仁医疗设备科技有限公司,Institut Pasteur de Dakar,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0470,河南省蓝天医疗器械有限公司,Advy Chemical Pvt Ltd.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0471,安信纳米生物科技（珠海）有限公司,Seqirus Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0472,上海复星长征医学科学有限公司,"ABON Biopharm (Hangzhou) CO.,LTD",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,"Shanghai Fosun Long March Medical Science Co., Ltd.（官网）",,annotator A
+G1-0473,东莞市医脉实业有限公司,"Guilin Pharmaceutical Co., Ltd.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0475,海口市制药厂有限公司,"Roche Molecular Systems, Inc.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0476,首航洁能(泉州）医疗科技有限公司,Roche Registration GmbH,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0477,宁波上村电子有限公司,Pfizer Europe MA EEIG,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0478,南京晨伟医疗设备有限公司,Styrax Pharma Pvt Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0479,河南驼人贝斯特 医疗器械有限公司,Ipca (Corp),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0481,湖北艾马斯-威达劳保用品有限公司,Sanofi Vaccines Canada Ltd.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0482,南昌市福康医疗器械有限公司,Serum Institute of India Pvt. Ltd.,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0483,福建省晋江市嘉禾服装有限公司,Lupin Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0484,彬州市美戈尔衣业有限公司,Sinopharm Zhijun Shenzhen Pharm Co Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0485,河南辉瑞生物医电技术有限公司,"CR San Jiu (You Yang) Pharmaceutical Co., Ltd",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0487,洁宝日化（湘西）有限责任公司,Antibiotice SA,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0488,南昌市兴兴医疗器械有限公司,"OraSure Technologies, Inc.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0489,河南省科隆医疗器械有限公司,Biocon Biologics Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0490,洪湖市明星医疗器械有限公司,ViiV Healthcare BV (Netherlands),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0491,广州南雪医疗器械有限公司,Calyx Chemicals & Pharmaceuticals Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0492,南昌市意尔康医疗器械有限公司,Cadila (Trasad Rd - PK Dept),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0493,四川友邦企业有限公司,Medopharm Private Limited,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0494,九江高科制药技术有限公司,Roche Diagnostics GmbH,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0495,湖南明康中锦医疗科技发展有限公司,MedImmune,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0496,贵州鸿鑫医疗器械科技有限公司,"Guilin Pharmaceutical Co., Ltd.",B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0498,湖南大自然制药有限公司,PT Sanbe Farma (Corp),B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0499,浙江艾明德生物科技有限公司,Haffkine Bio Pharmaceutical Corporation Ltd,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
+G1-0500,重庆上坤医疗器械有限公司,Bio-Manguinhos/Fiocruz,B5_random_cross,随机交叉,随机交叉,NMPA / 英文实体池（见 context_a）,WHO PQ 四清单 / CRP v2,different,未查到官方英文名,,annotator A
